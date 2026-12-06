@@ -569,6 +569,38 @@ public record actually contains. What it does not close: Hill matrices nobody ha
 down (26^9 at dimension 3 is not enumerable), and VIC keys outside the date window or built
 from a phrase not in the vocabulary used here.
 
+## 15. Archived gsmg.io pages: embedded artifacts and version diffs (2026-12-06)
+
+Source material: 167 distinct captures pulled from the Wayback Machine over 21 gsmg.io URLs
+(root, `theseedisplanted`, `puzzle` in three cases, the 64-hex phase path, the long
+`choiceisanillusion...` path, `phase1verification`, `puzzlesupposethisone`,
+`youarewrongaboutdirhunt`, `youmeandself`, `puzzle/stage5`, `version.json`, `manifest.json`,
+`robots.txt`, the bundled JS and CSS, the app source map, and the white-rabbit image), plus
+364 archived bodies already cached inside the public solver corpus. 531 files in all.
+
+Artifacts extracted per class: 509,463 quoted JS/HTML strings, 119,789 base64-shaped runs,
+7,595 hex runs of 16 or more digits, 1,500 asset URLs, 934 meta contents, 86 HTML comments,
+6 data attributes. Each was tested as given, lowercased, as its basename, with the query
+string stripped, hex- or base64-decoded where the shape allowed, and as its SHA-256.
+
+| Family | Candidates | Match |
+| --- | --- | --- |
+| Embedded artifacts, all captures | 235,558 | 0 |
+| Tokens introduced by a later capture, 14 non-root paths | 1,178 | 0 |
+| Tokens introduced by a later capture, root page (132 versions) | 4,971 | 0 |
+
+241,707 candidates, 0 match. Running total for lead 3: 11,241,403.
+
+The version diff is the interesting negative: the puzzle pages were edited repeatedly, and
+every token that only appears from some capture onward was tested separately. The largest
+edits are the root page at 2019-08-26 (91 new tokens) and `puzzle` at 2020-11-12 (110) and
+2026-10-29 (67); each turned out to be site markup or asset-hash churn, not clue text.
+
+Limitations: the CDX endpoint was offline throughout, so captures were enumerated through the
+timemap link API, which lists mementos but not the original response headers; archived
+response headers are therefore untested. Captures above 4 MB (two bundled JS maps) were
+skipped.
+
 ## 11. Oracle fix: hex-encoded and WIF keys now read (issue #46, my314team / 314.run, 2026-10-18)
 
 my314team reported, with a reproducible synthetic witness, that `tools/oracle.py`'s
