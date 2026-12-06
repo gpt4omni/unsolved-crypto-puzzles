@@ -447,6 +447,59 @@ update that publicly reproducible half of the final gate had not been isolated a
 on its own. Section 9 is the first sweep of it, and section 10 records why every result
 obtained through the shipped oracle before that point has to be discarded.
 
+## 12. Lead 3 replay, part two: the generation logic of the historical scripts (2026-12-06)
+
+Row 8 and the first replay resubmitted only the *literal* strings harvested from the
+historical solver scripts. This section replays what those scripts *built at runtime*:
+token concatenations, permutations of decoded fragments, and chained cipher transforms.
+
+Corpus: 18 public GSMG repositories (clones of the community solver work), 2,193 Python
+files, 2,186 parsed with `ast` (7 unparseable, listed below). 1,460 of the parsed files
+contain candidate-generation logic (a string pool, a join, or a cipher call) as opposed to
+copied literals only.
+
+Harness: each candidate is pushed through four `Salted__` containers (the SalPhaseIon small
+blob, the phase 3.2.2 blob, the phase 3.2 container and the "Cosmic Duality" / "Dualite"
+blob), under both EVP key derivations (SHA-256 and MD5), with the candidate used both as
+`sha256(X).hexdigest()` and raw as the password. Every padding-valid plaintext is read
+through the extended readings (own SHA-256, first 32, last 32, SHA-256 of first 64, hex- and
+WIF-decodes, byte- and bit-reversals, doubling, halving, n+-1 mod the group order), and the
+candidate is additionally tested directly as key material (`sha256(X)`, and raw padded left
+or right to 32 bytes). Each 32-byte reading is compared, compressed and uncompressed,
+against `1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe`, `17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa` and
+`1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9`.
+
+| Family | Generation logic replayed | Candidates | Match |
+| --- | --- | --- | --- |
+| Literals | every distinct string literal in the corpus, deduplicated | 50,829 | 0 |
+| Permutations | all permutations of each script's own string pool, pools of size 2 to 8, joined with `""` and `" "` | 5,157,848 | 0 |
+| Ordered pairs | ordered pairs drawn from pools of size 9 to 60, both separators | 153,334 | 0 |
+| Chain, one stage | 80 long alphabetic puzzle objects x 500 corpus keys, Vigenere / Beaufort / variant Vigenere, plus Caesar 0-25 and Atbash, each re-encoded as itself, uppercase, Base64, Base58 and SHA-256 hex | 568,044 | 0 |
+| Chain, two stages | the same first stage under the puzzle-relevant keys, then a second stage (keyword-alphabet substitution over 300 corpus keys, Caesar 1-25, Atbash, reverse), re-encoded the same five ways | 3,633,182 | 0 |
+
+Total: 9,563,237 candidates, 0 match. Rate: 727 candidates/second/process measured on the
+full four-lock harness, 8 processes, so about 5,800/s; N / D puts the whole sweep near
+half an hour of wall time.
+
+Witness: yes. A synthetic `Salted__` blob encrypting a known private key under a known
+password was injected into `BLOBS`, and its address into the target set, before each run;
+the harness re-found it through the same code path (two readings, `first32` and `last32`).
+
+Unreplayable, 7 files, all for the same reason (they are not valid Python; the kit that
+contains them stores several scripts under names containing a newline, so the paths
+themselves are broken): `turjaun985123_gsmgiopuzzle/experiments/080-controls-repair-2026-12-02/scripts/h09_meta_controls.py`
+and six files under `bidcoinauction_gsmgio_puzzle_kit/` (`sanitize_and_validate.py`,
+`sanitize_and_validate.py.py`, `block_solver_v2.py`, `derive_btc_to_csv.py`,
+`final_forensics_runner.py` and the `manifest/` duplicates of the first three).
+
+What this closes: the dynamic half of lead 3 for concatenation and permutation generation,
+and for one- and two-stage keyed cipher chains over the corpus's own objects and keys, under
+all four containers rather than the small blob alone. What it does not close: generation
+logic that depends on an external input this corpus does not carry (downloaded wordlists,
+local image pixels, API responses), and cipher stages outside the chain tested here
+(Bifid, Playfair, Hill, VIC, straddling checkerboard), which the corpus references but whose
+keying is not reconstructible from the scripts alone.
+
 ## 11. Oracle fix: hex-encoded and WIF keys now read (issue #46, my314team / 314.run, 2026-10-18)
 
 my314team reported, with a reproducible synthetic witness, that `tools/oracle.py`'s
