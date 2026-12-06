@@ -500,6 +500,47 @@ local image pixels, API responses), and cipher stages outside the chain tested h
 (Bifid, Playfair, Hill, VIC, straddling checkerboard), which the corpus references but whose
 keying is not reconstructible from the scripts alone.
 
+## 13. Lead 3 replay, part three: classical cipher stages and external-input generators (2026-12-06)
+
+Section 12 closed the concatenation, permutation and keyed-substitution chains. This section
+covers what that pass listed as unreachable: the classical cipher stages the historical scripts
+reference but do not key reconstructibly, and the generators that need an input the script
+corpus does not carry. Same harness as section 12 (four `Salted__` containers, both EVP
+derivations, both password conventions, extended readings, direct key constructions, three
+addresses, compressed and uncompressed).
+
+Objects: the 570-symbol `FAED` stream, the 91-symbol `DBBI` stream, the `DBBI`-minus-VIC
+stream, the 1,075-symbol SalPhaseIon compact object, the 1,539-letter Architect plaintext,
+the VIC sentence and its 149-digit source, the 282-letter Hill/IFINDO stream, the poster
+spiral bits, and the `BTCSEED` Bifid decode with its odd (282) and even (281) sub-streams and
+the I/O-stripped reduction of the odd stream. Keys: 305, the 15 puzzle-confirmed ones
+(`dbifhceg`, `dbbi`, `thematrixhasyou`, `causality`, `fubcdora`, ...) plus the 290 most
+frequent short tokens of the script corpus.
+
+| Family | Parameterization | Candidates | Match |
+| --- | --- | --- | --- |
+| Bifid | 13 objects x 305 keyed squares (drop J) x periods 5, 6, 7, 8, 9, 10, 14, 23 and full length x decode and encode, 5 encodings each | 301,081 | 0 |
+| Playfair | 13 objects x 305 keyed squares x encipher and decipher | 32,181 | 0 |
+| Hill 2x2 | 13 objects x 316 matrices (305 key-derived, plus the community's K = [[1,19],[6,3]]) x mod 26 and mod 25 no-J x matrix and its inverse | 40,541 | 0 |
+| Straddling checkerboard / VIC | 26 digit sources x 4 checkerboard alphabets (including the confirmed `fubcdora/lethingkymvpszjqwx.`) x all 45 blank-column pairs | 19,847 | 0 |
+| `BTCSEED` decode as source | the decode, its tail, odd, even and I/O-stripped streams, each reversed, as letters, as square-index decimals and as the big-endian bytes of that decimal, plus 40 prefix and 40 suffix cuts | 3,086 | 0 |
+| Built-in wordlist | 234,450 `web2` words, each lowercase, uppercase, capitalized and as its own SHA-256 hex | 937,140 | 0 |
+| Image pixels | 69 puzzle images: file bytes, RGB and grayscale rasters, per-channel LSB and MSB planes in row- and column-major order, and the colour-symbol reading of small grids | 2,062 | 0 |
+
+Total: 1,335,938 candidates, 0 match. Running total with section 12: 10,899,175.
+
+Witnesses: two, both re-found through the same code. For the cipher stages, Bifid-decoding
+`FAED` with the square keyed `dbifhceg` at period = full length reproduces the community's
+`btcseed...` plaintext exactly, so the Bifid implementation and the keying convention are the
+puzzle's own. For the oracle path, a synthetic `Salted__` blob encrypting a known private key
+under a known password was injected into the blob and target sets and re-found.
+
+What this closes: the five classical stages above, at the parameterizations the scripts imply,
+over every object this folder and the public corpus hold. What it does not close: Hill at
+dimension 3 or higher, Playfair and Bifid with squares that are not keyword-generated
+(a 25!-sized space, not enumerable), and VIC's full procedure (the checkerboard is only its
+last step; the transposition stages need a date-and-phrase key nobody has derived).
+
 ## 11. Oracle fix: hex-encoded and WIF keys now read (issue #46, my314team / 314.run, 2026-10-18)
 
 my314team reported, with a reproducible synthetic witness, that `tools/oracle.py`'s
