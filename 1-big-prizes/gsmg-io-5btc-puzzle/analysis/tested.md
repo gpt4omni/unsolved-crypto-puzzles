@@ -479,7 +479,7 @@ against `1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe`, `17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyH
 
 Total: 9,563,237 candidates, 0 match. Rate: 727 candidates/second/process measured on the
 full four-lock harness, 8 processes, so about 5,800/s; N / D puts the whole sweep near
-half an hour of wall time.
+half an hour end to end.
 
 Witness: yes. A synthetic `Salted__` blob encrypting a known private key under a known
 password was injected into `BLOBS`, and its address into the target set, before each run;
