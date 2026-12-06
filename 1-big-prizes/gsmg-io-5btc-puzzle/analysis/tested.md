@@ -541,6 +541,34 @@ dimension 3 or higher, Playfair and Bifid with squares that are not keyword-gene
 (a 25!-sized space, not enumerable), and VIC's full procedure (the checkerboard is only its
 last step; the transposition stages need a date-and-phrase key nobody has derived).
 
+## 14. Lead 3 replay, part four: VIC transposition and Hill at dimension 3 and 6 (2026-12-06)
+
+The two stages section 13 left open, each bounded as its own family. Harness unchanged
+(four `Salted__` containers, both EVP derivations, both password conventions, extended
+readings, direct key constructions, three addresses, compressed and uncompressed).
+
+| Family | Parameterization | Candidates | Match |
+| --- | --- | --- | --- |
+| VIC transposition | 12 digit sources x 5,498 keys (every date from 2017-01-01 to 2021-12-31 as `YYYYMMDD`, `DDMMYYYY` and `YYMMDD`, plus 20 GSMG-vocabulary phrases) x plain and disrupted columnar transposition, then the confirmed checkerboard | 31,806 | 0 |
+| Hill, dimension 3 and 6 | 310 matrices (295 of size 3, 15 of size 6: every integer square matrix literally present in the public solver corpus and clue files, plus consecutive-window matrices read off the `BTCSEED` decode's square-index digits) x each matrix, its transpose, its negation and its inverse x mod 26 and mod 25 no-J x 13 objects | 68,715 | 0 |
+
+Total: 100,521 candidates, 0 match. Running total for lead 3: 10,999,696.
+
+The VIC family deduplicates hard (132,000 transposition-and-decode runs collapse to 31,806
+distinct candidates) because the transposition depends only on the rank pattern of the key's
+digits, and most dates in the window share a rank pattern with another date.
+
+Witnesses: the checkerboard reproduces the published VIC sentence
+(`incaseyoumanagetocrackthis...`) from the 149-digit source at blank columns 1 and 4 before
+any transposition is applied, and the oracle path re-finds the injected synthetic key as in
+sections 12 and 13.
+
+What this closes: the transposition stage of VIC under any date key in the puzzle's own
+window and the GSMG phrase vocabulary, and Hill at dimensions 3 and 6 for every matrix the
+public record actually contains. What it does not close: Hill matrices nobody has written
+down (26^9 at dimension 3 is not enumerable), and VIC keys outside the date window or built
+from a phrase not in the vocabulary used here.
+
 ## 11. Oracle fix: hex-encoded and WIF keys now read (issue #46, my314team / 314.run, 2026-10-18)
 
 my314team reported, with a reproducible synthetic witness, that `tools/oracle.py`'s
