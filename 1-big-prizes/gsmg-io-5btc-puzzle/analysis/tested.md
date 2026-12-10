@@ -447,6 +447,160 @@ update that publicly reproducible half of the final gate had not been isolated a
 on its own. Section 9 is the first sweep of it, and section 10 records why every result
 obtained through the shipped oracle before that point has to be discarded.
 
+## 12. Lead 3 replay, part two: the generation logic of the historical scripts (2026-12-06)
+
+Row 8 and the first replay resubmitted only the *literal* strings harvested from the
+historical solver scripts. This section replays what those scripts *built at runtime*:
+token concatenations, permutations of decoded fragments, and chained cipher transforms.
+
+Corpus: 18 public GSMG repositories (clones of the community solver work), 2,193 Python
+files, 2,186 parsed with `ast` (7 unparseable, listed below). 1,460 of the parsed files
+contain candidate-generation logic (a string pool, a join, or a cipher call) as opposed to
+copied literals only.
+
+Harness: each candidate is pushed through four `Salted__` containers (the SalPhaseIon small
+blob, the phase 3.2.2 blob, the phase 3.2 container and the "Cosmic Duality" / "Dualite"
+blob), under both EVP key derivations (SHA-256 and MD5), with the candidate used both as
+`sha256(X).hexdigest()` and raw as the password. Every padding-valid plaintext is read
+through the extended readings (own SHA-256, first 32, last 32, SHA-256 of first 64, hex- and
+WIF-decodes, byte- and bit-reversals, doubling, halving, n+-1 mod the group order), and the
+candidate is additionally tested directly as key material (`sha256(X)`, and raw padded left
+or right to 32 bytes). Each 32-byte reading is compared, compressed and uncompressed,
+against `1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe`, `17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa` and
+`1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9`.
+
+| Family | Generation logic replayed | Candidates | Match |
+| --- | --- | --- | --- |
+| Literals | every distinct string literal in the corpus, deduplicated | 50,829 | 0 |
+| Permutations | all permutations of each script's own string pool, pools of size 2 to 8, joined with `""` and `" "` | 5,157,848 | 0 |
+| Ordered pairs | ordered pairs drawn from pools of size 9 to 60, both separators | 153,334 | 0 |
+| Chain, one stage | 80 long alphabetic puzzle objects x 500 corpus keys, Vigenere / Beaufort / variant Vigenere, plus Caesar 0-25 and Atbash, each re-encoded as itself, uppercase, Base64, Base58 and SHA-256 hex | 568,044 | 0 |
+| Chain, two stages | the same first stage under the puzzle-relevant keys, then a second stage (keyword-alphabet substitution over 300 corpus keys, Caesar 1-25, Atbash, reverse), re-encoded the same five ways | 3,633,182 | 0 |
+
+Total: 9,563,237 candidates, 0 match. Rate: 727 candidates/second/process measured on the
+full four-lock harness, 8 processes, so about 5,800/s; N / D puts the whole sweep near
+half an hour end to end.
+
+Witness: yes. A synthetic `Salted__` blob encrypting a known private key under a known
+password was injected into `BLOBS`, and its address into the target set, before each run;
+the harness re-found it through the same code path (two readings, `first32` and `last32`).
+
+Unreplayable, 7 files, all for the same reason (they are not valid Python; the kit that
+contains them stores several scripts under names containing a newline, so the paths
+themselves are broken): `turjaun985123_gsmgiopuzzle/experiments/080-controls-repair-2026-12-02/scripts/h09_meta_controls.py`
+and six files under `bidcoinauction_gsmgio_puzzle_kit/` (`sanitize_and_validate.py`,
+`sanitize_and_validate.py.py`, `block_solver_v2.py`, `derive_btc_to_csv.py`,
+`final_forensics_runner.py` and the `manifest/` duplicates of the first three).
+
+What this closes: the dynamic half of lead 3 for concatenation and permutation generation,
+and for one- and two-stage keyed cipher chains over the corpus's own objects and keys, under
+all four containers rather than the small blob alone. What it does not close: generation
+logic that depends on an external input this corpus does not carry (downloaded wordlists,
+local image pixels, API responses), and cipher stages outside the chain tested here
+(Bifid, Playfair, Hill, VIC, straddling checkerboard), which the corpus references but whose
+keying is not reconstructible from the scripts alone.
+
+## 13. Lead 3 replay, part three: classical cipher stages and external-input generators (2026-12-06)
+
+Section 12 closed the concatenation, permutation and keyed-substitution chains. This section
+covers what that pass listed as unreachable: the classical cipher stages the historical scripts
+reference but do not key reconstructibly, and the generators that need an input the script
+corpus does not carry. Same harness as section 12 (four `Salted__` containers, both EVP
+derivations, both password conventions, extended readings, direct key constructions, three
+addresses, compressed and uncompressed).
+
+Objects: the 570-symbol `FAED` stream, the 91-symbol `DBBI` stream, the `DBBI`-minus-VIC
+stream, the 1,075-symbol SalPhaseIon compact object, the 1,539-letter Architect plaintext,
+the VIC sentence and its 149-digit source, the 282-letter Hill/IFINDO stream, the poster
+spiral bits, and the `BTCSEED` Bifid decode with its odd (282) and even (281) sub-streams and
+the I/O-stripped reduction of the odd stream. Keys: 305, the 15 puzzle-confirmed ones
+(`dbifhceg`, `dbbi`, `thematrixhasyou`, `causality`, `fubcdora`, ...) plus the 290 most
+frequent short tokens of the script corpus.
+
+| Family | Parameterization | Candidates | Match |
+| --- | --- | --- | --- |
+| Bifid | 13 objects x 305 keyed squares (drop J) x periods 5, 6, 7, 8, 9, 10, 14, 23 and full length x decode and encode, 5 encodings each | 301,081 | 0 |
+| Playfair | 13 objects x 305 keyed squares x encipher and decipher | 32,181 | 0 |
+| Hill 2x2 | 13 objects x 316 matrices (305 key-derived, plus the community's K = [[1,19],[6,3]]) x mod 26 and mod 25 no-J x matrix and its inverse | 40,541 | 0 |
+| Straddling checkerboard / VIC | 26 digit sources x 4 checkerboard alphabets (including the confirmed `fubcdora/lethingkymvpszjqwx.`) x all 45 blank-column pairs | 19,847 | 0 |
+| `BTCSEED` decode as source | the decode, its tail, odd, even and I/O-stripped streams, each reversed, as letters, as square-index decimals and as the big-endian bytes of that decimal, plus 40 prefix and 40 suffix cuts | 3,086 | 0 |
+| Built-in wordlist | 234,450 `web2` words, each lowercase, uppercase, capitalized and as its own SHA-256 hex | 937,140 | 0 |
+| Image pixels | 69 puzzle images: file bytes, RGB and grayscale rasters, per-channel LSB and MSB planes in row- and column-major order, and the colour-symbol reading of small grids | 2,062 | 0 |
+
+Total: 1,335,938 candidates, 0 match. Running total with section 12: 10,899,175.
+
+Witnesses: two, both re-found through the same code. For the cipher stages, Bifid-decoding
+`FAED` with the square keyed `dbifhceg` at period = full length reproduces the community's
+`btcseed...` plaintext exactly, so the Bifid implementation and the keying convention are the
+puzzle's own. For the oracle path, a synthetic `Salted__` blob encrypting a known private key
+under a known password was injected into the blob and target sets and re-found.
+
+What this closes: the five classical stages above, at the parameterizations the scripts imply,
+over every object this folder and the public corpus hold. What it does not close: Hill at
+dimension 3 or higher, Playfair and Bifid with squares that are not keyword-generated
+(a 25!-sized space, not enumerable), and VIC's full procedure (the checkerboard is only its
+last step; the transposition stages need a date-and-phrase key nobody has derived).
+
+## 14. Lead 3 replay, part four: VIC transposition and Hill at dimension 3 and 6 (2026-12-06)
+
+The two stages section 13 left open, each bounded as its own family. Harness unchanged
+(four `Salted__` containers, both EVP derivations, both password conventions, extended
+readings, direct key constructions, three addresses, compressed and uncompressed).
+
+| Family | Parameterization | Candidates | Match |
+| --- | --- | --- | --- |
+| VIC transposition | 12 digit sources x 5,498 keys (every date from 2017-01-01 to 2021-12-31 as `YYYYMMDD`, `DDMMYYYY` and `YYMMDD`, plus 20 GSMG-vocabulary phrases) x plain and disrupted columnar transposition, then the confirmed checkerboard | 31,806 | 0 |
+| Hill, dimension 3 and 6 | 310 matrices (295 of size 3, 15 of size 6: every integer square matrix literally present in the public solver corpus and clue files, plus consecutive-window matrices read off the `BTCSEED` decode's square-index digits) x each matrix, its transpose, its negation and its inverse x mod 26 and mod 25 no-J x 13 objects | 68,715 | 0 |
+
+Total: 100,521 candidates, 0 match. Running total for lead 3: 10,999,696.
+
+The VIC family deduplicates hard (132,000 transposition-and-decode runs collapse to 31,806
+distinct candidates) because the transposition depends only on the rank pattern of the key's
+digits, and most dates in the window share a rank pattern with another date.
+
+Witnesses: the checkerboard reproduces the published VIC sentence
+(`incaseyoumanagetocrackthis...`) from the 149-digit source at blank columns 1 and 4 before
+any transposition is applied, and the oracle path re-finds the injected synthetic key as in
+sections 12 and 13.
+
+What this closes: the transposition stage of VIC under any date key in the puzzle's own
+window and the GSMG phrase vocabulary, and Hill at dimensions 3 and 6 for every matrix the
+public record actually contains. What it does not close: Hill matrices nobody has written
+down (26^9 at dimension 3 is not enumerable), and VIC keys outside the date window or built
+from a phrase not in the vocabulary used here.
+
+## 15. Archived gsmg.io pages: embedded artifacts and version diffs (2026-12-06)
+
+Source material: 167 distinct captures pulled from the Wayback Machine over 21 gsmg.io URLs
+(root, `theseedisplanted`, `puzzle` in three cases, the 64-hex phase path, the long
+`choiceisanillusion...` path, `phase1verification`, `puzzlesupposethisone`,
+`youarewrongaboutdirhunt`, `youmeandself`, `puzzle/stage5`, `version.json`, `manifest.json`,
+`robots.txt`, the bundled JS and CSS, the app source map, and the white-rabbit image), plus
+364 archived bodies already cached inside the public solver corpus. 531 files in all.
+
+Artifacts extracted per class: 509,463 quoted JS/HTML strings, 119,789 base64-shaped runs,
+7,595 hex runs of 16 or more digits, 1,500 asset URLs, 934 meta contents, 86 HTML comments,
+6 data attributes. Each was tested as given, lowercased, as its basename, with the query
+string stripped, hex- or base64-decoded where the shape allowed, and as its SHA-256.
+
+| Family | Candidates | Match |
+| --- | --- | --- |
+| Embedded artifacts, all captures | 235,558 | 0 |
+| Tokens introduced by a later capture, 14 non-root paths | 1,178 | 0 |
+| Tokens introduced by a later capture, root page (132 versions) | 4,971 | 0 |
+
+241,707 candidates, 0 match. Running total for lead 3: 11,241,403.
+
+The version diff is the interesting negative: the puzzle pages were edited repeatedly, and
+every token that only appears from some capture onward was tested separately. The largest
+edits are the root page at 2019-08-26 (91 new tokens) and `puzzle` at 2020-11-12 (110) and
+2026-10-29 (67); each turned out to be site markup or asset-hash churn, not clue text.
+
+Limitations: the CDX endpoint was offline throughout, so captures were enumerated through the
+timemap link API, which lists mementos but not the original response headers; archived
+response headers are therefore untested. Captures above 4 MB (two bundled JS maps) were
+skipped.
+
 ## 11. Oracle fix: hex-encoded and WIF keys now read (issue #46, my314team / 314.run, 2026-10-18)
 
 my314team reported, with a reproducible synthetic witness, that `tools/oracle.py`'s
