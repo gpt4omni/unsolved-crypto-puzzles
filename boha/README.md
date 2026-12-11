@@ -11,11 +11,13 @@ balance can change between syncs; verify the address before spending time on it.
 
 ## Snapshot
 
-- boha version: `0.31.0` (data `a747e6ab583e`)
-- all records: 558 across 51 collections
-- unsolved records: 113
+- boha version: `0.32.0` (data `027d1b89a920`)
+- all records: 559 across 52 collections
+- unsolved records: 112
 - new in this sync: 0
-- no longer unsolved: 0
+- no longer unsolved: 1
+
+Removed records: `zden/level-halv`
 
 ## Unsolved records
 
@@ -59,7 +61,7 @@ balance can change between syncs; verify the address before spending time on it.
 | `bits/137` | bits | bitcoin | 13.7 BTC | `15nf31J46iLuK1ZkTnqHo7WgN5cARFK3RA` | funded-unspent (1,370,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/138` | bits | bitcoin | 13.8 BTC | `1Ab4vzG6wEQBDNQM1B2bvUz4fqXXdFk2WT` | funded-unspent (1,380,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/139` | bits | bitcoin | 13.9 BTC | `1Fz63c775VV9fNyj25d9Xfw3YHE6sKCxbt` | funded-unspent (1,390,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
-| `bits/140` | bits | bitcoin | 14.0000224 BTC | `1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo` | funded-unspent (1,400,002,240 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
+| `bits/140` | bits | bitcoin | 14.0000288 BTC | `1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo` | funded-unspent (1,400,002,240 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/141` | bits | bitcoin | 14.10014846 BTC | `1CD91Vm97mLQvXhrnoMChhJx4TP9MaQkJo` | funded-unspent (1,410,014,846 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/142` | bits | bitcoin | 14.2 BTC | `15MnK2jXPqTMURX4xC3h4mAZxyCcaWWEDD` | funded-unspent (1,420,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/143` | bits | bitcoin | 14.3 BTC | `13N66gCzWWHEZBxhVxG18P8wyjEWF9Yoi1` | funded-unspent (1,430,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
@@ -80,7 +82,7 @@ balance can change between syncs; verify the address before spending time on it.
 | `bits/158` | bits | bitcoin | 15.80001 BTC | `19z6waranEf8CcP8FqNgdwUe1QRxvUNKBG` | funded-unspent (1,580,001,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/159` | bits | bitcoin | 15.900026 BTC | `14u4nA5sugaswb6SZgn5av2vuChdMnD9E5` | funded-unspent (1,590,002,600 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/160` | bits | bitcoin | 16.00123082 BTC | `1NBC8uXJy1GiJ6drkiZa1WuKn51ps7EPTv` | funded-unspent (1,600,123,082 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
-| `bits/71` | bits | bitcoin | 7.10195986 BTC | `1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU` | funded-unspent (710,195,986 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
+| `bits/71` | bits | bitcoin | 7.10196696 BTC | `1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU` | funded-unspent (710,195,986 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/72` | bits | bitcoin | 7.20014379 BTC | `1JTK7s9YVYywfm5XUH7RNhHJH1LshCaRFR` | funded-unspent (720,014,379 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/73` | bits | bitcoin | 7.30013849 BTC | `12VVRNPi4SJqUTsp6FmqDqY5sGosDtysn4` | funded-unspent (730,013,849 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/74` | bits | bitcoin | 7.40004977 BTC | `1FWGcVDK3JGzCC3WtkYetULPszMaK2Jksv` | funded-unspent (740,004,977 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
@@ -133,7 +135,6 @@ balance can change between syncs; verify the address before spending time on it.
 | `weave/10` | weave | arweave | 500.02225493 AR | `bkjJGw3NLxs8OAyRxgTL-QFpiB3lBJqZ76kDhWdB-Rs` | funded-unspent (500.022255 AR) | [post](https://arweave.net/1fLPMP_smP6ipdIYbYUAZtFPwO4crdYr4kMVf5uTivg) |
 | `weave/11` | weave | ethereum | 1 ETH | `0xff2142e98e09b5344994f9beb9c56c95506b9f17` | funded-unspent (1.000000 ETH) | [post](https://arweave.net/CzITHnEIlkQw9SbaX5futCzFrKk1qe_NwvWnIBmP2fY) |
 | `weave/3` | weave | arweave | 1,000.16583801 AR | `wHP6OPG5GMF5dedo_CD8AAy6x8La-gfI5b5pk65Tx_0` | funded-unspent (1000.165838 AR) | [post](https://ur42unm2jhdm.arweave.net/VLJIGuTJewofKx8ad4JYQs93nEuGnkgjrIt_Sd2QPYw) |
-| `zden/level-halv` | zden | bitcoin | 0.003125 BTC | `1crypto24HCr178iMcKd5iUi5D4rsg1nK` | funded-unspent (312,500 sats) | [post](https://crypto.haluska.sk/cryptoHALV.png) |
 
 ## By collection
 
@@ -163,7 +164,6 @@ balance can change between syncs; verify the address before spending time on it.
 | walking-banks | 2 | 2 |
 | wealth-in-poetry | 1 | 1 |
 | weave | 3 | 3 |
-| zden | 1 | 1 |
 
 ## How this stays current
 

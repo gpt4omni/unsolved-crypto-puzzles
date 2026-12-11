@@ -2,13 +2,13 @@
   "schema_version": 1,
   "source": "https://github.com/agntn/puzzles",
   "package": "@agntn/puzzles",
-  "boha_version": "0.31.0",
-  "boha_data_version": "a747e6ab583e",
-  "generated_on": "2026-11-10",
+  "boha_version": "0.32.0",
+  "boha_data_version": "027d1b89a920",
+  "generated_on": "2026-12-11",
   "counts": {
-    "all_records": 558,
-    "collections": 51,
-    "unsolved": 113
+    "all_records": 559,
+    "collections": 52,
+    "unsolved": 112
   },
   "puzzles": [
     {
@@ -74,6 +74,12 @@
         },
         {
           "kind": "official",
+          "text": "I don\u2019t like rainbows. Everything else is in the post",
+          "source": "https://x.com/GemfinderOfX/status/1875574373853360303",
+          "date": "2025-01-04"
+        },
+        {
+          "kind": "official",
           "text": "It\u2019s there you just need to find the small thing everybody has overlooked so far",
           "source": "https://x.com/GemfinderOfX/status/1875737695177339343",
           "date": "2025-01-05"
@@ -83,6 +89,12 @@
           "text": "WIF",
           "source": "https://x.com/GemfinderOfX/status/1875982446598181044",
           "date": "2025-01-05"
+        },
+        {
+          "kind": "official",
+          "text": "THE FACE YOU MAKE WHEN PPL OVERLOOK THE OBVIOUS",
+          "source": "https://x.com/GemfinderOfX/status/1876302447796486163",
+          "date": "2025-01-06"
         },
         {
           "kind": "official",
@@ -116,13 +128,108 @@
         },
         {
           "kind": "official",
+          "text": "The Bitcoin is still there. All the clues are too. Grind",
+          "source": "https://x.com/GemfinderOfX/status/2022387091565613567",
+          "date": "2026-02-13"
+        },
+        {
+          "kind": "official",
           "text": "Every Nth character has something to say there could be a fixed interval skip cipher hidden in the sequence",
           "source": "https://x.com/GemfinderOfX/status/2027938957112279215",
           "date": "2026-03-01"
+        },
+        {
+          "kind": "official",
+          "text": "A rainbow over a sea of clouds (GIF)",
+          "source": "https://x.com/GemfinderOfX/status/2122181658984284485",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2122360200921550936",
+            "description": "The author's Yes when asked if the GIF was a new hint"
+          },
+          "date": "2026-11-16"
+        },
+        {
+          "kind": "official",
+          "text": "Yes it is a 0 ( zero ) not a \u201co\u201d and yes it appears as is in the WIF",
+          "source": "https://x.com/GemfinderOfX/status/2122436606015713739",
+          "date": "2026-11-16"
+        },
+        {
+          "kind": "official",
+          "text": "Yes you are correct, it\u2019s meant to be a puzzle remember? I\u2019ve given a lot of clues and 1 person was really close. Everything I\u2019ve said and wrote has a reason even if technically not \u201ccorrect\u201d",
+          "source": "https://x.com/GemfinderOfX/status/2124012727668748461",
+          "date": "2026-11-21"
+        },
+        {
+          "kind": "official",
+          "text": "The main idea of this is not taking things at face value.",
+          "source": "https://x.com/GemfinderOfX/status/2124012727668748461",
+          "date": "2026-11-21"
+        },
+        {
+          "kind": "official",
+          "text": "Good luck to all of you still working on this. I\u2019ve seen a handful of you guys making some leeway.",
+          "source": "https://x.com/GemfinderOfX/status/2125092863038124541",
+          "date": "2026-11-24"
+        },
+        {
+          "kind": "official",
+          "text": "I\u2019d say a little bit of understanding with math would be helpful (ai can do it if you couldn\u2019t) but the main thing is utility of the repeated hints \u201c\ud83c\udf08\u201d",
+          "source": "https://x.com/GemfinderOfX/status/2125356189613781186",
+          "date": "2026-11-24"
+        },
+        {
+          "kind": "official",
+          "text": "A BINGO GIF, the reply to how 9vw04 can appear in the WIF when the grid has no lowercase letters",
+          "source": "https://x.com/GemfinderOfX/status/2126384850781475133",
+          "date": "2026-11-27"
+        },
+        {
+          "kind": "official",
+          "text": "A few of you guys are making good headway on the puzzle!",
+          "source": "https://x.com/GemfinderOfX/status/2130391382930112544",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "official",
+          "text": "Rainbow table my friend \ud83d\ude0a",
+          "source": "https://x.com/GemfinderOfX/status/2130427801325154716",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "official",
+          "text": "Three rainbow table chains, plaintexts and hashes linked by H and R1 to R3 (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2130433759522791891",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "official",
+          "text": "Wouldn\u2019t be much of a puzzle if I said so, you got it a few people are so so close",
+          "source": "https://x.com/GemfinderOfX/status/2130463673206616566",
+          "date": "2026-12-09"
+        },
+        {
+          "kind": "official",
+          "text": "This is a good starting place if you are attempting my puzzle!",
+          "source": "https://x.com/GemfinderOfX/status/2130716105316642937",
+          "date": "2026-12-09"
+        },
+        {
+          "kind": "official",
+          "text": "https://privatekeys.pw/puzzles/9vw04",
+          "source": "https://x.com/GemfinderOfX/status/2130716105316642937",
+          "date": "2026-12-09"
         }
       ],
       "assets": {
         "puzzle": "puzzle.jpg",
+        "hints": [
+          "shanks.jpg",
+          "rainbow.mp4",
+          "table.jpg",
+          "bingo.mp4",
+          "chains.jpg"
+        ],
         "source_url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg?name=orig",
         "digests": [
           {
@@ -131,11 +238,41 @@
             "bytes": 337346,
             "url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg?name=orig",
             "archive": "https://web.archive.org/web/20250303015335id_/https://pbs.twimg.com/media/GfS12G-WUAE_Lt2?format=jpg&name=orig"
+          },
+          {
+            "file": "shanks.jpg",
+            "sha256": "11a3662a732c212bc12b9f96f77291ceda9628a9cf8c65eec9a2e08999bc3bdc",
+            "bytes": 45880,
+            "url": "https://pbs.twimg.com/media/Ggn3IcdXIAgCAME.jpg"
+          },
+          {
+            "file": "rainbow.mp4",
+            "sha256": "668c25d21aaf741f2658fed756a85a87494f99ddacb037405df42d4e2f52b67a",
+            "bytes": 90838,
+            "url": "https://video.twimg.com/tweet_video/HXOA-CObYAADAp2.mp4"
+          },
+          {
+            "file": "table.jpg",
+            "sha256": "318cbca20201ec9385a4e5eb436e528db1fd81875a4bfd7484dececbfd9543e7",
+            "bytes": 75172,
+            "url": "https://pbs.twimg.com/media/HX3YslUaAAE5Viu.jpg?name=orig"
+          },
+          {
+            "file": "bingo.mp4",
+            "sha256": "389725f278c766b258f047e3ce32ce185b1ae2a5cdc3728963e4c4c08b3babca",
+            "bytes": 72377,
+            "url": "https://video.twimg.com/tweet_video/HYJvv9jaUAEd5Ac.mp4"
+          },
+          {
+            "file": "chains.jpg",
+            "sha256": "b22fdabd4f85470a29c4e727adb3c27aaecb1092b99fd48ddc166411f7f0d3a5",
+            "bytes": 28772,
+            "url": "https://pbs.twimg.com/media/HZDSNe1aoAAZnst.jpg?name=orig"
           }
         ]
       },
       "stages": [],
-      "hint_count": 15,
+      "hint_count": 31,
       "tx_count": 4,
       "checked": {
         "state": "funded-unspent",
@@ -400,7 +537,7 @@
       "address": "1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU",
       "address_kind": "p2pkh",
       "status": "unsolved",
-      "prize": 7.10195986,
+      "prize": 7.10196696,
       "prize_asset": "BTC",
       "start_date": "2015-01-15",
       "source_url": "https://bitcointalk.org/index.php?topic=5218972",
@@ -411,7 +548,7 @@
       "assets": {},
       "stages": [],
       "hint_count": 0,
-      "tx_count": 72,
+      "tx_count": 73,
       "checked": {
         "state": "funded-unspent",
         "balance": 710195986,
@@ -1968,7 +2105,7 @@
       "address": "1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo",
       "address_kind": "p2pkh",
       "status": "unsolved",
-      "prize": 14.0000224,
+      "prize": 14.0000288,
       "prize_asset": "BTC",
       "start_date": "2015-01-15",
       "source_url": "https://bitcointalk.org/index.php?topic=5218972",
@@ -1982,7 +2119,7 @@
       "assets": {},
       "stages": [],
       "hint_count": 0,
-      "tx_count": 8,
+      "tx_count": 9,
       "checked": {
         "state": "funded-unspent",
         "balance": 1400002240,
@@ -3398,7 +3535,9 @@
           "clue5-wonders.jpg",
           "00111111.jpg",
           "qr1.jpg",
-          "qr2.jpg"
+          "qr2.jpg",
+          "beach.png",
+          "ship.png"
         ],
         "source_url": "https://p2gtreasure.com/Clues/p2g_clues.zip",
         "digests": [
@@ -3464,6 +3603,18 @@
             "bytes": 14009,
             "url": "https://p2gtreasure.com/Clues/qr2.jpg",
             "archive": "https://web.archive.org/web/20220131185620id_/http://p2gtreasure.com/Clues/qr2.jpg"
+          },
+          {
+            "file": "beach.png",
+            "sha256": "8be6f026b78ac1bab8e8d7fbcd8b791445edfe5da4cc947e40b737554fce0683",
+            "bytes": 142129,
+            "url": "https://drive.google.com/uc?export=download&id=1Z6hDNcfWfVwNkJJ1l4DvZm-MbuQD8Y6N"
+          },
+          {
+            "file": "ship.png",
+            "sha256": "585ed4ce7492d8a2aa1436fa5593c173ce1842edcdc0abaa7aef0b3676c4f8cc",
+            "bytes": 2896530,
+            "url": "https://drive.google.com/uc?export=download&id=1jzxIFQGmTnR3EB42bd-DPEJfe655XbhG"
           }
         ]
       },
@@ -3621,6 +3772,12 @@
           "date": "2026-10-07"
         },
         {
+          "kind": "official",
+          "text": "There's nothing weird you need to assume when solving, everything is very logical and self-contained. Though one needs to \ud83e\udd14 out of the \ud83d\udce6.",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67359054#msg67359054",
+          "date": "2026-11-18"
+        },
+        {
           "kind": "community",
           "text": "Phyllotaxis ?",
           "source": "https://bitcointalk.org/index.php?topic=5584952.msg66855641#msg66855641",
@@ -3647,7 +3804,7 @@
         ]
       },
       "stages": [],
-      "hint_count": 19,
+      "hint_count": 20,
       "tx_count": 1,
       "checked": {
         "state": "funded-unspent",
@@ -4514,56 +4671,6 @@
         "balance": 1000000000000000000,
         "unit": "wei",
         "source": "rpc",
-        "on": "2026-11-10"
-      }
-    },
-    {
-      "id": "zden/level-halv",
-      "collection": "zden",
-      "author": "Zden",
-      "chain": "bitcoin",
-      "address": "1crypto24HCr178iMcKd5iUi5D4rsg1nK",
-      "address_kind": "p2pkh",
-      "status": "unsolved",
-      "prize": 0.003125,
-      "prize_asset": "BTC",
-      "start_date": "2024-04-18",
-      "source_url": "https://crypto.haluska.sk/cryptoHALV.png",
-      "techniques": null,
-      "pubkey": null,
-      "pre_genesis": false,
-      "hints": [
-        {
-          "kind": "official",
-          "text": "Level HALV - my new crypto puzzle to celebrate the fourth Bitcoin Halving. This level is way easier than LVL 5. It shouldn't take long until it's solved.",
-          "source": "https://crypto.haluska.sk/",
-          "confirmation": {
-            "url": "https://web.archive.org/web/20240519071031/https://crypto.haluska.sk/",
-            "description": "Wayback capture of the puzzle page"
-          }
-        }
-      ],
-      "assets": {
-        "puzzle": "level-halv/puzzle.png",
-        "source_url": "https://crypto.haluska.sk/cryptoHALV.png",
-        "digests": [
-          {
-            "file": "level-halv/puzzle.png",
-            "sha256": "3a487ebaeb4801137f09159a2d533046936cd395f4e2f7d115ac554607790e95",
-            "bytes": 61566,
-            "url": "https://crypto.haluska.sk/cryptoHALV.png",
-            "archive": "https://web.archive.org/web/20250907231738id_/https://crypto.haluska.sk/cryptoHALV.png"
-          }
-        ]
-      },
-      "stages": [],
-      "hint_count": 1,
-      "tx_count": 1,
-      "checked": {
-        "state": "funded-unspent",
-        "balance": 312500,
-        "unit": "sats",
-        "source": "explorer",
         "on": "2026-11-10"
       }
     }
