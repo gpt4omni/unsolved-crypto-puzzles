@@ -467,3 +467,79 @@ Open follow-up, not yet done: re-read the 11,473 valid-padding plaintexts from l
 the extended readings, and flag any decrypt that is entirely printable over 64+ bytes (a wrong
 password gives that with probability about (95/256)^64, so such a plaintext is near-certain
 evidence of the right password even if no reading matches an address).
+
+## 20. The four-symbol stream of the Bifid output as a two-bit key carrier
+
+The Bifid decoding of the 570-character segment (keyed square `DBIFHCEG`, period 570)
+reproduces here byte for byte and starts `BTCSEED`. Its two interleaved streams are
+asymmetric in a way this folder had not recorded. The stream the folder works on is 285
+letters over a 25-letter alphabet and loses exactly 29 `I` and `O` letters to reach the
+256-symbol object. The other stream is 285 letters over exactly four symbols, `B` `C` `D`
+`E`, which are the four square cells (0,0), (0,1), (1,0), (1,1): two bits each. Dropping
+the same 29 positions leaves exactly 256 four-valued symbols, 512 bits, 64 bytes, which is
+the shape "half and better half" predicts.
+
+Method: all 24 assignments of `BCDE` to the four two-bit values, each forward and reversed
+and with the bit pair swapped; stream-level separation of the row bit from the column bit
+(R, C, R+C, C+R, inversions and reversals); over both the 285-symbol and the 256-symbol
+selections. Every 32-byte window of each byte string, and its SHA-256, compared against the
+prize, halving and third-door addresses as compressed and uncompressed P2PKH. Also the 29
+dropped `I`/`O` letters as a 29-bit object in both polarities (103,993,525 and 432,877,386),
+and the 256-symbol object as a base-23 number under both alphabet orders and as base-5
+Polybius coordinates.
+
+Result: 1,026 key derivations, 0 match. Witness: sha256("causality") reproduces
+`1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ` through the same address code. Date: 2026-11-29.
+
+## 21. The pad-length filter, and the password families it clears
+
+The small blob is 96 bytes: 16 of header and 80 of ciphertext. A 64-byte plaintext (two raw
+keys) pads to a full 16-byte block, so the correct password shows pad length 16, while a
+wrong password that happens to pass PKCS7 shows pad length 1 with probability about 255/256.
+Measured on that blob: 69 of 20,000 random passwords give valid padding and every one of
+them has pad length 1 (0.35 percent, matching 1/256). A claimed decrypt of this blob with a
+79-byte plaintext is therefore a padding accident, which is the status of the community
+"two typos" result (issue 108 of the community repository): its 79-byte plaintext reproduces
+here under EVP-MD5, but it requires two Base64 characters to be changed on the live page,
+and the page's own layout (64 characters, the binary marker that reads `enter`, 64
+characters) shows the published blob is intact two-line OpenSSL output.
+
+Families cleared under this filter against the small blob, the phase 3.2.2 blob and the
+Dualite blob, each candidate in raw form and as its lowercase hex SHA-256, under both EVP
+digests:
+
+| Family | Candidates | Decryptions | pad >= 2 (expected) | Result |
+| --- | --- | --- | --- | --- |
+| Concatenations of up to 4 of 10 documented tokens, 4 separators, 2 cases | 46,820 | 374,560 | 7 (5.7) | 0 match |
+| Page-derived strings: the token stream, its segments, their digit forms, the 149-digit object, iterated digests | 159 | 2,862 | 0 (0.04) | 0 match |
+| Architect monologue and the 3.2.2 plaintext: every suffix and every window up to 15 words | 9,640 | 115,680 | 2 (1.8) | 0 match |
+| 14x14 image sum lists: rows, columns and both, each black/white polarity, every blue and yellow value 0 to 16, as digits, as letters, hyphen-joined | 11,848 | 142,176 | 5 (2.2) | 0 match |
+| The Bifid plaintext and its two streams as password strings | 32 | 384 | 0 (0.006) | 0 match |
+| Permutations of 2 to 5 of 15 documented answers | 398,000 | 4,776,000 | 68 (73) | 0 match |
+| Permutations of 6 and 7 of the 10 core answers | 756,000 | 9,072,000 | 116 (138) | 0 match |
+
+Every hit count sits at the chance rate and no hit had pad length above 2. Rate: 535,000
+decryptions per second over 8 cores. Witness: the phase-2 blob under sha256("causality")
+returns pad length 16 and its known plaintext through the same code. Date: 2026-11-29.
+
+## 22. Readings of the two undecoded a-i segments that produce nothing legible
+
+The 91-symbol segment before `matrixsumlist` and the 570-symbol segment after it are drawn
+from `a` to `i` only, with no `o`, unlike the two `z`-separated segments that decode to
+`lastwordsbeforearchichoice` and `thispassword`.
+
+Ruled out as readings of either segment: integer-to-hex-to-ASCII in base 9 and base 10 under
+five symbol orders and both directions (the method that opens the `z`-segments); the VIC
+straddling checkerboard with the puzzle's own `FUBCDORA.LETHINGKYMVPS/JQZXW` alphabet over
+all 90 ordered escape-digit pairs, three digit maps and both directions; Trifid over three
+cube orders; row and column sums for every factorization of 91 and of 570; a1z26 dictionary
+parses against a 370,105-word list; multi-tap keypad decoding (the run lengths, maximum 5,
+rule it out); pair and triple indexing into the Architect monologue, the 91-letter phrase,
+the 149-digit object and the blob itself; and the 91-symbol segment used as a key over the
+570-symbol segment under addition, subtraction and XOR mod 9 in both directions.
+
+Two measurements worth keeping: the 570-symbol segment has index of coincidence 0.118
+against 0.111 for uniform over nine symbols, so it carries no substitution of English; the
+91-symbol segment has 0.151 with a strongly skewed profile, so it is the structured one. The
+91-symbol segment is also not a nine-class encoding of the 91-letter phrase: the letter to
+symbol mapping is inconsistent. Date: 2026-11-29.

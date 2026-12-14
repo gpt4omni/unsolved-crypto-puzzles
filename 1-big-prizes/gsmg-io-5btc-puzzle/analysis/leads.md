@@ -191,3 +191,34 @@ password of both locks under 7 forms and 2 key derivations (`analysis/tested.md`
 section 15). The phase 1 image's text is transcribed and tested too (section 19). What
 survives is a non-literal reading of the two directives.
 Cost: an insight, not a sweep.
+
+## 10. The four-symbol stream of the Bifid output, not the 256-symbol object
+
+The Bifid step's output splits into two interleaved streams. This folder's leads 1 to 7 all
+target one of them, the 285-letter stream that reduces to the 256-symbol object. The other
+stream is 285 letters over exactly four symbols (`B`, `C`, `D`, `E`), and dropping the same
+29 positions that the `I`/`O` reduction drops leaves exactly 256 of them: 512 bits, 64
+bytes, the "half and better half" shape. Two bits per symbol is the natural reading, and it
+needs no letter-to-bit mask at all, unlike the 335,000,000-candidate search on the other
+stream.
+
+The direct readings are now negative (`analysis/tested.md` section 20), but the object
+itself remains the best-shaped key carrier on the page, and the obvious next moves are
+orderings other than linear: the spatial reading orders already applied to the
+256-symbol object, the 29 dropped positions used as a mask rather than as a deletion, and
+the pairing of each four-valued symbol with its partner letter in the other stream.
+
+What would confirm it: a 64-byte reading whose halves derive the prize address.
+What would kill it: exhausting the orderings above without a match, which would make the
+Bifid output a waypoint rather than the key's source.
+Cost: hours, not a large sweep; the space of orderings is small.
+
+## 11. The pad-length filter makes password sweeps effectively false-positive free
+
+Both 80-byte locks hold a plaintext of 64 to 79 bytes, and the two-key shape (64 bytes) pads
+to a full 16-byte block. A wrong password that passes PKCS7 at all gives pad length 1 in 255
+cases out of 256: measured, 69 of 20,000 random passwords pass, all with pad length 1. Any
+sweep should therefore record the pad length, treat pad >= 2 as a 1-in-65,536 event worth
+reporting, and treat pad 16 as proof. This retires the "valid padding" class of false claims,
+including the community's "two typos" decrypt of the small blob, whose 79-byte plaintext
+reproduces here and is a padding accident (`analysis/tested.md` section 21).
