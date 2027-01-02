@@ -2,13 +2,13 @@
   "schema_version": 1,
   "source": "https://github.com/agntn/puzzles",
   "package": "@agntn/puzzles",
-  "boha_version": "0.31.0",
-  "boha_data_version": "a747e6ab583e",
-  "generated_on": "2026-11-10",
+  "boha_version": "0.32.3",
+  "boha_data_version": "7f347a3e34c3",
+  "generated_on": "2027-01-02",
   "counts": {
-    "all_records": 558,
-    "collections": 51,
-    "unsolved": 113
+    "all_records": 584,
+    "collections": 54,
+    "unsolved": 109
   },
   "puzzles": [
     {
@@ -74,6 +74,12 @@
         },
         {
           "kind": "official",
+          "text": "I don\u2019t like rainbows. Everything else is in the post",
+          "source": "https://x.com/GemfinderOfX/status/1875574373853360303",
+          "date": "2025-01-04"
+        },
+        {
+          "kind": "official",
           "text": "It\u2019s there you just need to find the small thing everybody has overlooked so far",
           "source": "https://x.com/GemfinderOfX/status/1875737695177339343",
           "date": "2025-01-05"
@@ -83,6 +89,12 @@
           "text": "WIF",
           "source": "https://x.com/GemfinderOfX/status/1875982446598181044",
           "date": "2025-01-05"
+        },
+        {
+          "kind": "official",
+          "text": "THE FACE YOU MAKE WHEN PPL OVERLOOK THE OBVIOUS",
+          "source": "https://x.com/GemfinderOfX/status/1876302447796486163",
+          "date": "2025-01-06"
         },
         {
           "kind": "official",
@@ -116,13 +128,643 @@
         },
         {
           "kind": "official",
+          "text": "The Bitcoin is still there. All the clues are too. Grind",
+          "source": "https://x.com/GemfinderOfX/status/2022387091565613567",
+          "date": "2026-02-13"
+        },
+        {
+          "kind": "official",
           "text": "Every Nth character has something to say there could be a fixed interval skip cipher hidden in the sequence",
           "source": "https://x.com/GemfinderOfX/status/2027938957112279215",
           "date": "2026-03-01"
+        },
+        {
+          "kind": "official",
+          "text": "A rainbow over a sea of clouds (GIF)",
+          "source": "https://x.com/GemfinderOfX/status/2122181658984284485",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2122360200921550936",
+            "description": "The author's Yes when asked if the GIF was a new hint"
+          },
+          "date": "2026-11-16"
+        },
+        {
+          "kind": "official",
+          "text": "Yes it is a 0 ( zero ) not a \u201co\u201d and yes it appears as is in the WIF",
+          "source": "https://x.com/GemfinderOfX/status/2122436606015713739",
+          "date": "2026-11-16"
+        },
+        {
+          "kind": "official",
+          "text": "Yes you are correct, it\u2019s meant to be a puzzle remember? I\u2019ve given a lot of clues and 1 person was really close. Everything I\u2019ve said and wrote has a reason even if technically not \u201ccorrect\u201d",
+          "source": "https://x.com/GemfinderOfX/status/2124012727668748461",
+          "date": "2026-11-21"
+        },
+        {
+          "kind": "official",
+          "text": "The main idea of this is not taking things at face value.",
+          "source": "https://x.com/GemfinderOfX/status/2124012727668748461",
+          "date": "2026-11-21"
+        },
+        {
+          "kind": "official",
+          "text": "Good luck to all of you still working on this. I\u2019ve seen a handful of you guys making some leeway.",
+          "source": "https://x.com/GemfinderOfX/status/2125092863038124541",
+          "date": "2026-11-24"
+        },
+        {
+          "kind": "official",
+          "text": "I\u2019d say a little bit of understanding with math would be helpful (ai can do it if you couldn\u2019t) but the main thing is utility of the repeated hints \u201c\ud83c\udf08\u201d",
+          "source": "https://x.com/GemfinderOfX/status/2125356189613781186",
+          "date": "2026-11-24"
+        },
+        {
+          "kind": "official",
+          "text": "A BINGO GIF, the reply to how 9vw04 can appear in the WIF when the grid has no lowercase letters",
+          "source": "https://x.com/GemfinderOfX/status/2126384850781475133",
+          "date": "2026-11-27"
+        },
+        {
+          "kind": "official",
+          "text": "A few of you guys are making good headway on the puzzle!",
+          "source": "https://x.com/GemfinderOfX/status/2130391382930112544",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "official",
+          "text": "Rainbow table my friend \ud83d\ude0a",
+          "source": "https://x.com/GemfinderOfX/status/2130427801325154716",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "official",
+          "text": "Three rainbow table chains, plaintexts and hashes linked by H and R1 to R3 (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2130433759522791891",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "official",
+          "text": "Wouldn\u2019t be much of a puzzle if I said so, you got it a few people are so so close",
+          "source": "https://x.com/GemfinderOfX/status/2130463673206616566",
+          "date": "2026-12-09"
+        },
+        {
+          "kind": "official",
+          "text": "This is a good starting place if you are attempting my puzzle!",
+          "source": "https://x.com/GemfinderOfX/status/2130716105316642937",
+          "date": "2026-12-09"
+        },
+        {
+          "kind": "official",
+          "text": "https://privatekeys.pw/puzzles/9vw04",
+          "source": "https://x.com/GemfinderOfX/status/2130716105316642937",
+          "date": "2026-12-09"
+        },
+        {
+          "kind": "official",
+          "text": "The grid is exactly how I designed it to be. There aren\u2019t any mistakes. And like I\u2019ve said before any \u201cmistakes\u201d are intentional mistakes \ud83e\udd2b",
+          "source": "https://x.com/GemfinderOfX/status/2131391353125028187",
+          "date": "2026-12-11"
+        },
+        {
+          "kind": "official",
+          "text": "A man pointing at his reflection, the puzzle grid over both faces, and a caption: \u201cThose grey numbers aren\u2019t shift instructions \u2014they\u2019re a map. They tell you which characters to take, and in what order.\u201d (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2131392651085906022",
+          "date": "2026-12-11"
+        },
+        {
+          "kind": "official",
+          "text": "Key is in WIF format",
+          "source": "https://x.com/GemfinderOfX/status/2131496096644104326",
+          "date": "2026-12-11"
+        },
+        {
+          "kind": "official",
+          "text": "I sent it like that  for a reason.",
+          "source": "https://x.com/GemfinderOfX/status/2131559163004350926",
+          "date": "2026-12-12"
+        },
+        {
+          "kind": "official",
+          "text": "I made it challenging yes, what\u2019s that old saying? Iron sharpens iron something along those lines\u2026",
+          "source": "https://x.com/GemfinderOfX/status/2131625975339438263",
+          "date": "2026-12-12"
+        },
+        {
+          "kind": "official",
+          "text": "9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04 9vw04",
+          "source": "https://x.com/GemfinderOfX/status/2131878249080951135",
+          "date": "2026-12-12"
+        },
+        {
+          "kind": "official",
+          "text": "Indicium",
+          "source": "https://x.com/GemfinderOfX/status/2132360735246409792",
+          "date": "2026-12-14"
+        },
+        {
+          "kind": "official",
+          "text": "A computer in ASCII art, its screen reading 11 22 33 44 66 77 88 99, Ask an empty wallet what it's worth and 1 + e^(2\u03c0i/3) + e^(4\u03c0i/3), its tower marked [55] (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2132360735246409792",
+          "date": "2026-12-14"
+        },
+        {
+          "kind": "official",
+          "text": "What we call chaos is just patterns we haven't recognized.",
+          "source": "https://x.com/GemfinderOfX/status/2132902986234179741",
+          "date": "2026-12-15"
+        },
+        {
+          "kind": "official",
+          "text": "Map [ path ] in 48 hours. It won\u2019t be the solution but it till help point you in the direction of finding it.",
+          "source": "https://x.com/GemfinderOfX/status/2133434747569504307",
+          "date": "2026-12-17"
+        },
+        {
+          "kind": "official",
+          "text": "- wait maybe I did say that?",
+          "source": "https://x.com/GemfinderOfX/status/2133434747569504307",
+          "date": "2026-12-17"
+        },
+        {
+          "kind": "official",
+          "text": "A drive-thru order screen of 55s and 100s, one line of 155, total $680.00 (video)",
+          "source": "https://x.com/GemfinderOfX/status/2133435811232448699",
+          "date": "2026-12-17"
+        },
+        {
+          "kind": "official",
+          "text": "[5] [5]",
+          "source": "https://x.com/GemfinderOfX/status/2133451812653183155",
+          "date": "2026-12-17"
+        },
+        {
+          "kind": "community",
+          "text": "Does colour matter for every character?",
+          "source": "https://x.com/Kashifl03677670/status/2133647087770423746",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2133648275425370377",
+            "description": "The author's Yes"
+          },
+          "date": "2026-12-17"
+        },
+        {
+          "kind": "official",
+          "text": "Hey @grok how many words are in this post ?",
+          "source": "https://x.com/GemfinderOfX/status/2133769936602534093",
+          "date": "2026-12-18"
+        },
+        {
+          "kind": "official",
+          "text": "Claude is better than grok anyway",
+          "source": "https://x.com/GemfinderOfX/status/2133771161414848744",
+          "date": "2026-12-18"
+        },
+        {
+          "kind": "official",
+          "text": "A chatbot's count of 55 words in the puzzle post: 49 in the main message and 6 in \u201cAddress showing proof of funds. 9vw04\u201d (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2133771161414848744",
+          "date": "2026-12-18"
+        },
+        {
+          "kind": "official",
+          "text": "You\u2019re a top contender for the winner. Once the map ( path ) is up I\u2019m sure you\u2019ll figure it out. Godspeed",
+          "source": "https://x.com/GemfinderOfX/status/2133783117966286992",
+          "date": "2026-12-18"
+        },
+        {
+          "kind": "official",
+          "text": "What can I say it\u2019s an pretty important number",
+          "source": "https://x.com/GemfinderOfX/status/2134152339368157472",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "Just typed it up as an example",
+          "source": "https://x.com/GemfinderOfX/status/2134161834106310905",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "A list of seed phrases for accounts 1116 to 1144 (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2134199363799068845",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "community",
+          "text": "Is this the map? So we need to find bip39 wordlist from the post?",
+          "source": "https://x.com/solver1998/status/2134216092134334854",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2134312692450205998",
+            "description": "The author's No not map."
+          },
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "community",
+          "text": "It's a map ? \ud83d\udc40",
+          "source": "https://x.com/Kashifl03677670/status/2134310134260314552",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2134312717796397404",
+            "description": "The author's No not yet"
+          },
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "About 3 months it was before any half decent AI so it was all by hand I was expecting 6-12 months solve time.",
+          "source": "https://x.com/GemfinderOfX/status/2134378289288593558",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "Map is getting closer will be a fun interactive site not a mundane post.",
+          "source": "https://x.com/GemfinderOfX/status/2134396455779766739",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "Aall Roads Lead to 9vw04, handwritten on lined paper and seen through a sight (picture)",
+          "source": "https://x.com/GemfinderOfX/status/2134400436551762381",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "To keep the integrity of the puzzle the \u201cmap\u201d will require basic knowledge of this puzzle.",
+          "source": "https://x.com/GemfinderOfX/status/2134415444220223695",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "It\u2019s not going to be a hard thing to understand once you see it. But I hope you will all enjoy it and explore it THOROUGHLY VERY VERY THOROUGHLY.",
+          "source": "https://x.com/GemfinderOfX/status/2134415444220223695",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "Map",
+          "source": "https://x.com/GemfinderOfX/status/2134431419707650310",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "4:55:55",
+          "source": "https://x.com/GemfinderOfX/status/2134431419707650310",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "4:55:55 PM MST / 23:55:55 UTC",
+          "source": "https://x.com/GemfinderOfX/status/2134432043266363788",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "Explore it all very thoroughly.",
+          "source": "https://x.com/GemfinderOfX/status/2134437605089644598",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "All hints from original post remain correct.",
+          "source": "https://x.com/GemfinderOfX/status/2134437605089644598",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "Aall roads lead to 9vw04",
+          "source": "https://x.com/GemfinderOfX/status/2134437605089644598",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "https://9vw04.9vw04.workers.dev",
+          "source": "https://x.com/GemfinderOfX/status/2134437605089644598",
+          "date": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "text": "There are 5 passwords to access different pages each giving a different portion of the path.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "1. Everything is in the original post.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "Read the post as data, not as a caption.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "2. Find the right entry point in the chart.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "5V9W3Y",
+          "source": "https://9vw04.9vw04.workers.dev/",
+          "confirmation": {
+            "url": "https://x.com/ChrisI84cr/status/2134606011432337573",
+            "description": "A player's list of what the pages hide, with 5V9W3Y on the first"
+          }
+        },
+        {
+          "kind": "official",
+          "text": "3. Walk forward.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "One direction, one pass. You're collecting material, not meaning.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "4. Run it through a simple table.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "A plain mapping you could do on paper, not a crypto step. It leaves you with a mixed key.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "9vw54",
+          "source": "https://9vw04.9vw04.workers.dev/",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2135201964829122841",
+            "description": "The author on page two\u2019s hint: \u201cit reveals 9vw54\u201d"
+          }
+        },
+        {
+          "kind": "official",
+          "text": "5. 9vw04 confirms you're right. If it doesn't show up, your starting point or direction was wrong.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "6. Resolve the zero. The 0 in 9vw04 is on purpose. WIF has no zeros. The original post tells you what to do with it.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "You end up with a 55-character string. It isn't a WIF, and that's on purpose.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "keep looking",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "8. Run BSGS with that string against the public key.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "The string isn't the key. It's what makes the key findable.",
+          "source": "https://9vw04.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "Looks like 1/2/4/5 have been figured out!",
+          "source": "https://x.com/GemfinderOfX/status/2134446406723318184",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Each part also has an additional clue within it! If you can find one of them I\u2019d be interested to hear about it.",
+          "source": "https://x.com/GemfinderOfX/status/2134446406723318184",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Anyone find a hint inside of the pages yet??",
+          "source": "https://x.com/GemfinderOfX/status/2134463332396699992",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "community",
+          "text": "Should the original post text be used for a simple table?",
+          "source": "https://x.com/CoolGuy67cl/status/2134474514029580406",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2134475389154324487",
+            "description": "The author's Yes"
+          },
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Page 4 talks about it",
+          "source": "https://x.com/GemfinderOfX/status/2134516649151836363",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Correct layout not sure if it\u2019s the correct permutations. You\u2019ll have to try and see yourself",
+          "source": "https://x.com/GemfinderOfX/status/2134519763112177901",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "I think someone said it in this post double check.",
+          "source": "https://x.com/GemfinderOfX/status/2134718027451236387",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Newspaper columns of filler words with 55 scattered through them (video)",
+          "source": "https://x.com/GemfinderOfX/status/2134724561489084845",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "1 last hint will drop and then the puzzle will be fully back into your hands.",
+          "source": "https://x.com/GemfinderOfX/status/2134761429404356674",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Everything has been in the original Post since the first day. I didn\u2019t make it easy so you can just claim 2k outright. It was a challenge to challenge those who love that. If you struggle to see it authenticity that is your own issue to figure out.",
+          "source": "https://x.com/GemfinderOfX/status/2134845980608733481",
+          "date": "2026-12-21"
+        },
+        {
+          "kind": "official",
+          "text": "It has like many others. Its solvable, just not an easy solve.",
+          "source": "https://x.com/GemfinderOfX/status/2134858841213014394",
+          "date": "2026-12-21"
+        },
+        {
+          "kind": "official",
+          "text": "Anyone find Easter Egg on page 4/5 yet?",
+          "source": "https://x.com/GemfinderOfX/status/2135148720564142585",
+          "date": "2026-12-21"
+        },
+        {
+          "kind": "official",
+          "text": "Yes a given example of \u201chow\u201d the WIF appears. Obviously \u201c0 [zero]\u201d cannot be in the WIF. As I said it appears 2 times in the key. I made it clear [55] is important and as in page two\u2019s hint it reveals 9vw54.",
+          "source": "https://x.com/GemfinderOfX/status/2135201964829122841",
+          "date": "2026-12-22"
+        },
+        {
+          "kind": "official",
+          "text": "**********9vw04**********9vw04 \u274c",
+          "source": "https://x.com/GemfinderOfX/status/2135201964829122841",
+          "date": "2026-12-22"
+        },
+        {
+          "kind": "official",
+          "text": "**********9vw54**********9vw54 \u2705",
+          "source": "https://x.com/GemfinderOfX/status/2135201964829122841",
+          "date": "2026-12-22"
+        },
+        {
+          "kind": "official",
+          "text": "\u2014Examples not correct placement\u2014",
+          "source": "https://x.com/GemfinderOfX/status/2135201964829122841",
+          "date": "2026-12-22"
+        },
+        {
+          "kind": "official",
+          "text": "Each page has a hint 4/5 are the hardest ones 5 is extra hard",
+          "source": "https://x.com/GemfinderOfX/status/2135461777278456093",
+          "date": "2026-12-22"
+        },
+        {
+          "kind": "official",
+          "text": "No I only see \u201c9vw54\u201d appear once in this string should have 2",
+          "source": "https://x.com/GemfinderOfX/status/2135517991186141399",
+          "date": "2026-12-22"
+        },
+        {
+          "kind": "official",
+          "text": "If the 9vw04 puzzle is the universe. 55 is the big bang.",
+          "source": "https://x.com/GemfinderOfX/status/2136187565569102010",
+          "confirmation": {
+            "url": "https://x.com/GemfinderOfX/status/2136188702225576250",
+            "description": "The author calls it more of a directional hint"
+          },
+          "date": "2026-12-24"
+        },
+        {
+          "kind": "official",
+          "text": "The final hint for the 9vw04 puzzle\u2026",
+          "source": "https://x.com/GemfinderOfX/status/2136627030250934361",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "https://six.9vw04.workers.dev",
+          "source": "https://x.com/GemfinderOfX/status/2136627030250934361",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "For the cypherpunks Bitcoin has lost, and for the one who started it all.",
+          "source": "https://six.9vw04.workers.dev/"
+        },
+        {
+          "kind": "official",
+          "text": "There is a lot more to find \ud83d\ude09",
+          "source": "https://x.com/GemfinderOfX/status/2136634606644601145",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "Memorial, still more to be found.",
+          "source": "https://x.com/GemfinderOfX/status/2136642513872294035",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "Not a lot is hidden in the code on this one. Think patterns and angles.",
+          "source": "https://x.com/GemfinderOfX/status/2136653581478768887",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "Len Len Hal",
+          "source": "https://x.com/GemfinderOfX/status/2136657429551349906",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "It is guess work if you don\u2019t find the correct string to make it from. Anything is guesswork without using the correct method.",
+          "source": "https://x.com/GemfinderOfX/status/2136659860045582771",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "Not in the site or code itself. But in the words yes.",
+          "source": "https://x.com/GemfinderOfX/status/2136692827384062024",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "I can\u2019t wait to see who finds the first string on this new page",
+          "source": "https://x.com/GemfinderOfX/status/2136856393642827847",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "Yes will be the last hint",
+          "source": "https://x.com/GemfinderOfX/status/2136858792881262971",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "official",
+          "text": "Definitely not a quick table.",
+          "source": "https://x.com/GemfinderOfX/status/2137240704573493644",
+          "date": "2026-12-27"
+        },
+        {
+          "kind": "official",
+          "text": "Something along these lines yes. The text in the post aside from the grid is important in many ways.",
+          "source": "https://x.com/GemfinderOfX/status/2137241576267284504",
+          "date": "2026-12-27"
+        },
+        {
+          "kind": "official",
+          "text": "2/ The zero. A WIF can't contain a 0. That's the format, not my opinion. That's exactly why Step 6 tells you to resolve it. The 0 is there on purpose. If an old reply of mine made that unclear, the site is the final word.",
+          "source": "https://x.com/GemfinderOfX/status/2137307707371860480",
+          "date": "2026-12-27"
+        },
+        {
+          "kind": "official",
+          "text": "3/ You're acting like you have to do all of this by hand. You don't. The table in Step 4 is simple enough for paper. After that, a computer does the heavy math. Your job is to see what goes into it, and everything you need for that is in the original post.",
+          "source": "https://x.com/GemfinderOfX/status/2137307707371860480",
+          "date": "2026-12-27"
+        },
+        {
+          "kind": "official",
+          "text": "4/ \"Only the original post\" and \"use an algorithm\" don't contradict each other. The post gives you the information. BSGS is what you do with it. A map doesn't stop being a map because you need a car.",
+          "source": "https://x.com/GemfinderOfX/status/2137307707371860480",
+          "date": "2026-12-27"
         }
       ],
       "assets": {
         "puzzle": "puzzle.jpg",
+        "hints": [
+          "shanks.jpg",
+          "rainbow.mp4",
+          "table.jpg",
+          "bingo.mp4",
+          "chains.jpg",
+          "mirror.jpg",
+          "roll-safe.mp4",
+          "indicium.jpg",
+          "drive-thru.mp4",
+          "words.jpg",
+          "seeds.jpg",
+          "sight.jpg",
+          "newspaper.mp4"
+        ],
         "source_url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg?name=orig",
         "digests": [
           {
@@ -131,11 +773,239 @@
             "bytes": 337346,
             "url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg?name=orig",
             "archive": "https://web.archive.org/web/20250303015335id_/https://pbs.twimg.com/media/GfS12G-WUAE_Lt2?format=jpg&name=orig"
+          },
+          {
+            "file": "shanks.jpg",
+            "sha256": "11a3662a732c212bc12b9f96f77291ceda9628a9cf8c65eec9a2e08999bc3bdc",
+            "bytes": 45880,
+            "url": "https://pbs.twimg.com/media/Ggn3IcdXIAgCAME.jpg"
+          },
+          {
+            "file": "rainbow.mp4",
+            "sha256": "668c25d21aaf741f2658fed756a85a87494f99ddacb037405df42d4e2f52b67a",
+            "bytes": 90838,
+            "url": "https://video.twimg.com/tweet_video/HXOA-CObYAADAp2.mp4"
+          },
+          {
+            "file": "table.jpg",
+            "sha256": "318cbca20201ec9385a4e5eb436e528db1fd81875a4bfd7484dececbfd9543e7",
+            "bytes": 75172,
+            "url": "https://pbs.twimg.com/media/HX3YslUaAAE5Viu.jpg?name=orig"
+          },
+          {
+            "file": "bingo.mp4",
+            "sha256": "389725f278c766b258f047e3ce32ce185b1ae2a5cdc3728963e4c4c08b3babca",
+            "bytes": 72377,
+            "url": "https://video.twimg.com/tweet_video/HYJvv9jaUAEd5Ac.mp4"
+          },
+          {
+            "file": "chains.jpg",
+            "sha256": "b22fdabd4f85470a29c4e727adb3c27aaecb1092b99fd48ddc166411f7f0d3a5",
+            "bytes": 28772,
+            "url": "https://pbs.twimg.com/media/HZDSNe1aoAAZnst.jpg?name=orig"
+          },
+          {
+            "file": "mirror.jpg",
+            "sha256": "96202d06164268e0952b3460fcf7749c6aec1df62a8721273516b29f3a36dc7a",
+            "bytes": 220033,
+            "url": "https://pbs.twimg.com/media/HZQ6UfqbsAAqqvj.jpg?name=orig"
+          },
+          {
+            "file": "roll-safe.mp4",
+            "sha256": "fdbd025a483c8ffc8ec1d0556b6602836f7f7294cf96b6c5d5d51d55b7fd56d0",
+            "bytes": 40785,
+            "url": "https://video.twimg.com/tweet_video/HZTRwklagAAdrBY.mp4"
+          },
+          {
+            "file": "indicium.jpg",
+            "sha256": "536414f5761c8e5e0926980cdf52df811bd39f42ff19ed292ee0bd704bb2044b",
+            "bytes": 71043,
+            "url": "https://pbs.twimg.com/media/HZeqyYobMAANAIt.jpg?name=orig"
+          },
+          {
+            "file": "drive-thru.mp4",
+            "sha256": "aef8d6fbe99d232b8148abe749d4f55b303a43ca9befa22b5d357b5d5b347c61",
+            "bytes": 6758372,
+            "url": "https://video.twimg.com/amplify_video/2133435765917114368/vid/avc1/1886x1320/xBkp0Ni2hKpCWOOj.mp4?tag=29"
+          },
+          {
+            "file": "words.jpg",
+            "sha256": "acd7b071fea430c5bf1ae63f7a4cc1e9949f0366bfe126ba7b0e5069f7dd7a82",
+            "bytes": 98846,
+            "url": "https://pbs.twimg.com/media/HZytkDObgAAh2_t.jpg?name=orig"
+          },
+          {
+            "file": "seeds.jpg",
+            "sha256": "3f79ded4b9022854f78afc4da5a3f122c0082125607be37ee4666a7e1d7bf35b",
+            "bytes": 161647,
+            "url": "https://pbs.twimg.com/media/HZ4zAsmaEAAoeTE.jpg?name=orig"
+          },
+          {
+            "file": "sight.jpg",
+            "sha256": "ae9f2c2903dc0c91638f032a51f7e051d0079864fd5a3cb6a982be63f55a7516",
+            "bytes": 217908,
+            "url": "https://pbs.twimg.com/media/HZ7p4q8aAAAiIqJ.jpg?name=orig"
+          },
+          {
+            "file": "newspaper.mp4",
+            "sha256": "1cc0073a539888c4ee3c726d77af3deee4dc01070073b6e1ac8635c06204414a",
+            "bytes": 1912986,
+            "url": "https://video.twimg.com/amplify_video/2134724534171574272/vid/avc1/1080x614/KMjxOtaedSNUdRJq.mp4?tag=29"
+          },
+          {
+            "file": "map.html",
+            "sha256": "3da3aa4f48f154bba3767bf3d474f23c2ef5862a9886d21836ef6bfcee2f0a10",
+            "bytes": 30464,
+            "url": "https://9vw04.9vw04.workers.dev/"
+          },
+          {
+            "file": "summit.html",
+            "sha256": "cca497bbe507fb53bece6fc9cf3085eba21cbfec689627f9739c6303af7616a8",
+            "bytes": 132589,
+            "url": "https://six.9vw04.workers.dev/"
+          },
+          {
+            "file": "memorial.txt",
+            "sha256": "189b144a7cca3320a9dfbd847974aa17498820c0983e7f405ae0802f6b8d0dfd",
+            "bytes": 10443
           }
         ]
       },
-      "stages": [],
-      "hint_count": 15,
+      "stages": [
+        {
+          "name": "Part 1",
+          "about": "Steps 1 and 2 of the path, spelled out in ones and zeros.",
+          "artifacts": [
+            {
+              "name": "map",
+              "url": "https://9vw04.9vw04.workers.dev/",
+              "file": "map.html"
+            }
+          ],
+          "answer": {
+            "text": "Password: 55",
+            "source": "https://9vw04.9vw04.workers.dev/"
+          },
+          "techniques": [
+            {
+              "name": "binary",
+              "source": "https://9vw04.9vw04.workers.dev/"
+            }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "about": "Steps 3 and 4 in hex, under a heading worth clicking.",
+          "artifacts": [
+            {
+              "name": "map",
+              "url": "https://9vw04.9vw04.workers.dev/",
+              "file": "map.html"
+            }
+          ],
+          "answer": {
+            "text": "Password: i dont like rainbows",
+            "source": "https://9vw04.9vw04.workers.dev/"
+          }
+        },
+        {
+          "name": "Part 3",
+          "about": "A field of fives, where each rainbow 5 you catch gives up the next word of steps 5 and 6.",
+          "artifacts": [
+            {
+              "name": "map",
+              "url": "https://9vw04.9vw04.workers.dev/",
+              "file": "map.html"
+            }
+          ],
+          "answer": {
+            "text": "Password: i love bitcoin",
+            "source": "https://x.com/Archeremon/status/2134448733026738593",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "name": "Part 4",
+          "about": "A mock block explorer with two messages in hex behind OP_RETURN.",
+          "artifacts": [
+            {
+              "name": "map",
+              "url": "https://9vw04.9vw04.workers.dev/",
+              "file": "map.html"
+            }
+          ],
+          "answer": {
+            "text": "Password: bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v",
+            "source": "https://9vw04.9vw04.workers.dev/"
+          }
+        },
+        {
+          "name": "Part 5",
+          "about": "A padlock in ASCII, step 8 and the public key to run it against.",
+          "artifacts": [
+            {
+              "name": "map",
+              "url": "https://9vw04.9vw04.workers.dev/",
+              "file": "map.html"
+            }
+          ],
+          "answer": {
+            "text": "Password: mirror",
+            "source": "https://9vw04.9vw04.workers.dev/"
+          }
+        },
+        {
+          "name": "Summit",
+          "about": "Six coffins under an ASCII mountain range, waiting for the right order.",
+          "artifacts": [
+            {
+              "name": "Summit",
+              "url": "https://six.9vw04.workers.dev/",
+              "file": "summit.html"
+            }
+          ],
+          "answer": {
+            "text": "Coffins: Len, Len, Hal, Dan, Hal, Tim, John",
+            "source": "https://six.9vw04.workers.dev/"
+          }
+        },
+        {
+          "name": "Page 6",
+          "about": "Sixteen boxes for a password, right behind the coffins.",
+          "artifacts": [
+            {
+              "name": "Summit",
+              "url": "https://six.9vw04.workers.dev/",
+              "file": "summit.html"
+            }
+          ],
+          "answer": {
+            "text": "Password: U5V9W3Y6Z2R7O0B4",
+            "source": "https://six.9vw04.workers.dev/"
+          }
+        },
+        {
+          "name": "In memory",
+          "about": "A wall of grid scraps, each a door with a word on it, and one of them opens on a memorial.",
+          "artifacts": [
+            {
+              "name": "Summit",
+              "url": "https://six.9vw04.workers.dev/",
+              "file": "summit.html"
+            },
+            {
+              "name": "memorial text",
+              "url": "https://six.9vw04.workers.dev/",
+              "file": "memorial.txt"
+            }
+          ],
+          "answer": {
+            "text": "Door: memory",
+            "source": "https://six.9vw04.workers.dev/"
+          }
+        }
+      ],
+      "hint_count": 117,
       "tx_count": 4,
       "checked": {
         "state": "funded-unspent",
@@ -400,7 +1270,7 @@
       "address": "1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU",
       "address_kind": "p2pkh",
       "status": "unsolved",
-      "prize": 7.10195986,
+      "prize": 7.10196696,
       "prize_asset": "BTC",
       "start_date": "2015-01-15",
       "source_url": "https://bitcointalk.org/index.php?topic=5218972",
@@ -411,7 +1281,7 @@
       "assets": {},
       "stages": [],
       "hint_count": 0,
-      "tx_count": 72,
+      "tx_count": 73,
       "checked": {
         "state": "funded-unspent",
         "balance": 710195986,
@@ -1968,7 +2838,7 @@
       "address": "1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo",
       "address_kind": "p2pkh",
       "status": "unsolved",
-      "prize": 14.0000224,
+      "prize": 14.0000288,
       "prize_asset": "BTC",
       "start_date": "2015-01-15",
       "source_url": "https://bitcointalk.org/index.php?topic=5218972",
@@ -1982,7 +2852,7 @@
       "assets": {},
       "stages": [],
       "hint_count": 0,
-      "tx_count": 8,
+      "tx_count": 9,
       "checked": {
         "state": "funded-unspent",
         "balance": 1400002240,
@@ -2813,7 +3683,7 @@
       "address": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
       "address_kind": "p2pkh",
       "status": "unsolved",
-      "prize": 1.25649674,
+      "prize": 1.2565988,
       "prize_asset": "BTC",
       "start_date": "2019-04-13",
       "source_url": "https://gsmg.io/puzzle",
@@ -2971,8 +3841,8 @@
             }
           ],
           "answer": {
-            "text": "A VIC straddling checkerboard with 1 and 4 as the blank digits, then a substitution solver over its letters, turns the number into IN CASE YOU MANAGE TO CRACK THIS THE PRIVATE KEYS BELONG TO HALF AND BETTER HALF AND THEY ALSO NEED FUNDS TO LIVE.",
-            "source": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md#3-httpsgsmgiochoiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+            "text": "The April 2020 writeup used a plain alphabet on a VIC straddling checkerboard with 1 and 4 blank. A substitution solver turned the result into IN CASE YOU MANAGE TO CRACK THIS THE PRIVATE KEYS BELONG TO HALF AND BETTER HALF AND THEY ALSO NEED FUNDS TO LIVE.",
+            "source": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/c4b6a20e8bff6ae1df1e8b1819b6fd1d27d361df/README.md#L264-L274",
             "date": "2020-04-26"
           },
           "techniques": [
@@ -2984,7 +3854,7 @@
         },
         {
           "name": "SalPhaseIon",
-          "about": "A back door in the first image. The page path is the SHA-256 of the text printed under the grid, and behind it sits one long line of mostly the letters a to i, with a few words mixed in and a base64 blob split into single characters. The blob opens with Salted__, which says OpenSSL made it, not which cipher or key derivation. Parts of the letters decode. The writeup has no password for the blob.",
+          "about": "A back door in the first image. Join the banner and the prize address. Drop the spaces and the dot in GSMG.IO. Hash GSMGIO5BTCPUZZLECHALLENGE1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe with SHA-256 and the lowercase hex gives you the page path. On that page, drop the spaces in the long line of letters. Take 64 characters starting at U2FsdGVk, skip the 40 letters that spell enter in binary, then take the next 64. Together the two halves decode from base64 to a blob starting with Salted__. That header doesn't tell us the cipher or key derivation. The writeup has no password for the blob.",
           "artifacts": [
             {
               "name": "letters and blob",
@@ -3006,7 +3876,7 @@
         }
       ],
       "hint_count": 0,
-      "tx_count": 129,
+      "tx_count": 139,
       "checked": {
         "state": "funded-unspent",
         "balance": 125649674,
@@ -3191,53 +4061,6 @@
       }
     },
     {
-      "id": "mineshop",
-      "collection": "mineshop",
-      "author": "Guntis Vitolins",
-      "chain": "ethereum",
-      "address": "0x9C2F44EFAd0c1E852a09dF9939e6DaF061140CaF",
-      "address_kind": "standard",
-      "status": "unsolved",
-      "prize": 8.61254155426562,
-      "prize_asset": "ETH",
-      "start_date": "2020-02-12",
-      "source_url": "https://www.youtube.com/watch?v=w4mpiuBP_aY",
-      "techniques": [
-        {
-          "name": "hidden-seed-words",
-          "source": "https://www.youtube.com/watch?v=w4mpiuBP_aY"
-        }
-      ],
-      "pubkey": {
-        "value": "04e1a30fe567710a3592a56eb479d251fe7456e1f0791c39bf54691a50edab08b44904515ff30c07f354815bb2a45d83576ee8e320ab52058b35e715611fbc4f9d",
-        "format": "uncompressed"
-      },
-      "pre_genesis": false,
-      "hints": [
-        {
-          "kind": "official",
-          "text": "12 wallet seed words- 6 are hidden in this video (description, tags, title,video basically could be anywhere in this video) 6.words are hidden in original post. This task will unlock wallet to claim 10 eth.",
-          "source": "https://www.youtube.com/watch?v=w4mpiuBP_aY",
-          "confirmation": {
-            "url": "https://mineshop.eu/blog/mineshop-blog-tutorials/crypto-pumping-hardcore-research-portfolio-update-how-are-we-doing",
-            "description": "The companion post states the same split: six words in the video, six in the post."
-          },
-          "date": "2020-02-12"
-        }
-      ],
-      "assets": {},
-      "stages": [],
-      "hint_count": 1,
-      "tx_count": 13,
-      "checked": {
-        "state": "funded-unspent",
-        "balance": 8612541554265619929,
-        "unit": "wei",
-        "source": "rpc",
-        "on": "2026-11-10"
-      }
-    },
-    {
       "id": "move-over-brokers/en-medium-1",
       "collection": "move-over-brokers",
       "author": "Keir Finlow-Bates",
@@ -3344,138 +4167,52 @@
       }
     },
     {
-      "id": "path-to-greatness",
-      "collection": "path-to-greatness",
-      "author": "Justin Patterson",
-      "chain": "litecoin",
-      "address": "LUtL7qnm3gzxKjHcfVLSjydqhhinTVmTmS",
+      "id": "oobit",
+      "collection": "oobit",
+      "author": "Mestre Ca\u00e7atal",
+      "chain": "bitcoin",
+      "address": "1KKtnqLdK17ndRRwF8zaKZH6FSkSmTN6fk",
       "address_kind": "p2pkh",
       "status": "unsolved",
-      "prize": 3.02608794,
-      "prize_asset": "LTC",
-      "start_date": "2021-02-05",
-      "source_url": "https://p2gtreasure.com/",
-      "techniques": [
-        {
-          "name": "aes",
-          "source": "https://p2gtreasure.com/Clues/computer_screen.jpg"
-        }
-      ],
+      "prize": 0.01545,
+      "prize_asset": "BTC",
+      "start_date": "2026-06-02",
+      "source_url": "https://bitcoinpuzzles.io/pt/puzzles/139",
+      "techniques": null,
       "pubkey": null,
       "pre_genesis": false,
       "hints": [
         {
           "kind": "official",
-          "text": "Clues can be found inside the demo, and will lead you to a Litecoin wallet's private key.",
-          "source": "https://p2gtreasure.com/old/index.html",
+          "text": "Desafio Oobit [1]+3",
+          "source": "https://bitcoinpuzzles.io/pt/puzzles/139/tab/detalhes",
           "confirmation": {
-            "url": "https://web.archive.org/web/20210205193730/https://www.p2gtreasure.com/",
-            "description": "Wayback capture of the first site, February 2021"
-          }
-        },
-        {
-          "kind": "official",
-          "text": "The first and last steps are the only steps I will ever provide.",
-          "source": "https://p2gtreasure.com/old/rules.html"
-        },
-        {
-          "kind": "official",
-          "text": "The clues above will lead to a Litecoin wallet's private key.",
-          "source": "https://p2gtreasure.com/",
-          "confirmation": {
-            "url": "https://web.archive.org/web/20210516142206/https://www.p2gtreasure.com/",
-            "description": "Wayback capture of the site with the clue images, May 2021"
+            "url": "https://web.archive.org/web/20260811080029/https://bitcoinpuzzles.io/pt/puzzles/139",
+            "description": "The August capture preserves the same opening line in the page description."
           }
         }
       ],
       "assets": {
-        "puzzle": "computer-screen.jpg",
-        "hints": [
-          "clue1-imagine.jpg",
-          "clue2-scramble.jpg",
-          "clue3-wasd.jpg",
-          "clue4-chess.jpg",
-          "clue5-wonders.jpg",
-          "00111111.jpg",
-          "qr1.jpg",
-          "qr2.jpg"
-        ],
-        "source_url": "https://p2gtreasure.com/Clues/p2g_clues.zip",
+        "puzzle": "puzzle.png",
+        "source_url": "https://falling-dream-4791.fly.storage.tigris.dev/puzzles/ca168e8f-9153-4ed6-8f0a-8291dcfbc44d.png",
         "digests": [
           {
-            "file": "computer-screen.jpg",
-            "sha256": "f14bdfc2a1bf532cdb7a2da6b30034bdd6d96478b37f664658d5678fb2d800f2",
-            "bytes": 478546,
-            "url": "https://p2gtreasure.com/Clues/computer_screen.jpg",
-            "archive": "https://web.archive.org/web/20220420084754id_/http://p2gtreasure.com/Clues/computer_screen.jpg"
-          },
-          {
-            "file": "clue1-imagine.jpg",
-            "sha256": "787861023f2d1ee6cc6d4ab21f9344f13b275cc6d0c2a03ea02a38c42724db5c",
-            "bytes": 564308,
-            "url": "https://p2gtreasure.com/Clues/clue1_imagine.jpg",
-            "archive": "https://web.archive.org/web/20220406031947id_/http://p2gtreasure.com/Clues/clue1_imagine.jpg"
-          },
-          {
-            "file": "clue2-scramble.jpg",
-            "sha256": "c6e07d7a53faafa17f2d57ee0971462da80494d79d0fcf3ebb39b9630dc92e5e",
-            "bytes": 537001,
-            "url": "https://p2gtreasure.com/Clues/clue2_scramble.jpg",
-            "archive": "https://web.archive.org/web/20220309153614id_/http://p2gtreasure.com/Clues/clue2_scramble.jpg"
-          },
-          {
-            "file": "clue3-wasd.jpg",
-            "sha256": "15c5fae68f242e2dc23f51100fac2ca574528c5284e737bda3cd59707a6e678b",
-            "bytes": 556777,
-            "url": "https://p2gtreasure.com/Clues/clue3_wasd.jpg",
-            "archive": "https://web.archive.org/web/20220403042134id_/http://p2gtreasure.com/Clues/clue3_wasd.jpg"
-          },
-          {
-            "file": "clue4-chess.jpg",
-            "sha256": "6603d1c29220e64b744d34704ec57f90560a6490d152fdb0ce8cc03a6da6a359",
-            "bytes": 575085,
-            "url": "https://p2gtreasure.com/Clues/clue4_chess.jpg",
-            "archive": "https://web.archive.org/web/20220309152900id_/http://p2gtreasure.com/Clues/clue4_chess.jpg"
-          },
-          {
-            "file": "clue5-wonders.jpg",
-            "sha256": "d348d9b36dc010e32c1b3689698c0d88793e031faf581214369fd229a793e119",
-            "bytes": 609035,
-            "url": "https://p2gtreasure.com/Clues/clue5_wonders.jpg",
-            "archive": "https://web.archive.org/web/20220502024511id_/http://p2gtreasure.com/Clues/clue5_wonders.jpg"
-          },
-          {
-            "file": "00111111.jpg",
-            "sha256": "91dfcca1727e3361c3d090a9ff4d90d97667dba0b7cf53263a9316510542e744",
-            "bytes": 506238,
-            "url": "https://p2gtreasure.com/Clues/00111111.jpg",
-            "archive": "https://web.archive.org/web/20220318211629id_/http://p2gtreasure.com/Clues/00111111.jpg"
-          },
-          {
-            "file": "qr1.jpg",
-            "sha256": "d5b6bd00e6c84f7d2c7b60de168db885fdf5e2e0d2ce964a62dd887460a162f4",
-            "bytes": 13569,
-            "url": "https://p2gtreasure.com/Clues/qr1.jpg",
-            "archive": "https://web.archive.org/web/20220417012026id_/http://p2gtreasure.com/Clues/qr1.jpg"
-          },
-          {
-            "file": "qr2.jpg",
-            "sha256": "120d72fde754740493e42627bbb561d5e7176429a9e221f24eef268346c1c2e9",
-            "bytes": 14009,
-            "url": "https://p2gtreasure.com/Clues/qr2.jpg",
-            "archive": "https://web.archive.org/web/20220131185620id_/http://p2gtreasure.com/Clues/qr2.jpg"
+            "file": "puzzle.png",
+            "sha256": "ee28042c3f398ba4b09380f40c3d5b4f6460a8eb0466b15a1f79c1e2b6e2bb10",
+            "bytes": 8157593,
+            "url": "https://falling-dream-4791.fly.storage.tigris.dev/puzzles/ca168e8f-9153-4ed6-8f0a-8291dcfbc44d.png"
           }
         ]
       },
       "stages": [],
-      "hint_count": 3,
-      "tx_count": 8,
+      "hint_count": 1,
+      "tx_count": 2,
       "checked": {
         "state": "funded-unspent",
-        "balance": 302608794,
-        "unit": "litoshis",
+        "balance": 1545000,
+        "unit": "sats",
         "source": "electrum",
-        "on": "2026-11-10"
+        "on": "2027-01-02"
       }
     },
     {
@@ -3621,6 +4358,42 @@
           "date": "2026-10-07"
         },
         {
+          "kind": "official",
+          "text": "There's nothing weird you need to assume when solving, everything is very logical and self-contained. Though one needs to \ud83e\udd14 out of the \ud83d\udce6.",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67359054#msg67359054",
+          "date": "2026-11-18"
+        },
+        {
+          "kind": "official",
+          "text": "Pretty close until the LLM seems to have chewed some magic mushrooms. I guess this is what frontier models end up doing when running out of options.",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67448309#msg67448309",
+          "date": "2026-12-15"
+        },
+        {
+          "kind": "official",
+          "text": "Emojis with blue faces on a spinning globe of coloured tiles, posted with \u2049\ufe0f (GIF)",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67463460#msg67463460",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "Everything required to solve the puzzle and move the funds is in the first post. Hints are optional, not recovery steps. I think you guys are at around 70%. I'm still amazed on how no one noticed the obvious weird thing in the picture.",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67464058#msg67464058",
+          "date": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "text": "the puzzle is solvable, the key can be found in less than 5 milliseconds, and everything is in the first post. No secret tweaks, it's not my problem you're not getting down to the basics and are stuck at the surface, or that you still actually think any sort of LLM can help.",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67487389#msg67487389",
+          "date": "2026-12-28"
+        },
+        {
+          "kind": "official",
+          "text": "Modular arithmetic, Bitcoin's curve, and basic computer science.",
+          "source": "https://bitcointalk.org/index.php?topic=5584952.msg67489365#msg67489365",
+          "date": "2026-12-29"
+        },
+        {
           "kind": "community",
           "text": "Phyllotaxis ?",
           "source": "https://bitcointalk.org/index.php?topic=5584952.msg66855641#msg66855641",
@@ -3635,6 +4408,9 @@
       ],
       "assets": {
         "puzzle": "puzzle.png",
+        "hints": [
+          "globe.gif"
+        ],
         "source_url": "https://www.talkimg.com/images/2026/06/05/UrS0Mq.png",
         "digests": [
           {
@@ -3643,11 +4419,17 @@
             "bytes": 1687922,
             "url": "https://www.talkimg.com/images/2026/06/05/UrS0Mq.png",
             "archive": "https://web.archive.org/web/20260925213920id_/https://www.talkimg.com/images/2026/06/05/UrS0Mq.png"
+          },
+          {
+            "file": "globe.gif",
+            "sha256": "fa535fdf097ef75106ce09ebda044c9efe5ef1a3aa30ce3f31b77b1dca73653a",
+            "bytes": 2495396,
+            "url": "https://talkimg.com/images/2026/12/20/awC5jm.gif"
           }
         ]
       },
       "stages": [],
-      "hint_count": 19,
+      "hint_count": 25,
       "tx_count": 1,
       "checked": {
         "state": "funded-unspent",
@@ -3761,37 +4543,6 @@
       }
     },
     {
-      "id": "rushwallet/30",
-      "collection": "rushwallet",
-      "author": "Dmitri Kryptokov",
-      "chain": "bitcoin",
-      "address": "13Q8hJqagtd77ojTJcEZPjTz2sBFSsYxyj",
-      "address_kind": "p2pkh",
-      "status": "unsolved",
-      "prize": null,
-      "prize_asset": "BTC",
-      "start_date": "2014-09-22",
-      "source_url": "https://web.archive.org/web/20150208172337/https://rushwallet.com/contest",
-      "techniques": null,
-      "pubkey": {
-        "value": "04b28d687ff46211d3cf75021db818b86f70addcb42ccedf53f4280926bd2a7fba0784eb6b8d23313c3c85ea1df284cf2844371ca499fcb48ba8a26df651c29a85",
-        "format": "uncompressed"
-      },
-      "pre_genesis": false,
-      "hints": [],
-      "assets": {},
-      "stages": [],
-      "hint_count": 0,
-      "tx_count": 3,
-      "checked": {
-        "state": "funded-unspent",
-        "balance": 1000000,
-        "unit": "sats",
-        "source": "explorer",
-        "on": "2026-11-10"
-      }
-    },
-    {
       "id": "school-of-bitcoin",
       "collection": "school-of-bitcoin",
       "author": "School of Bitcoin",
@@ -3880,230 +4631,6 @@
       "stages": [],
       "hint_count": 8,
       "tx_count": 1,
-      "checked": {
-        "state": "funded-unspent",
-        "balance": 1000000,
-        "unit": "sats",
-        "source": "explorer",
-        "on": "2026-11-10"
-      }
-    },
-    {
-      "id": "seed-phrase",
-      "collection": "seed-phrase",
-      "author": "MetaNeer Labs",
-      "chain": "bitcoin",
-      "address": "bc1q7x3p3rkmkxgf20n3apkccqcmn5mdtsf8zx5227",
-      "address_kind": "p2wpkh",
-      "status": "unsolved",
-      "prize": 0.01,
-      "prize_asset": "BTC",
-      "start_date": "2024-07-12",
-      "source_url": "https://seed-phrase.com/",
-      "techniques": [
-        {
-          "name": "hidden-seed-words",
-          "source": "https://seed-phrase.com/"
-        },
-        {
-          "name": "aes",
-          "source": "https://seed-phrase.com/"
-        }
-      ],
-      "pubkey": null,
-      "pre_genesis": false,
-      "hints": [
-        {
-          "kind": "official",
-          "text": "Solve puzzles to uncover a secret recovery phrase that unlocks a Bitcoin wallet. The first person to decode the entire phrase will control its contents. Visit back here for additional clues and updates.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/cc31e9fb06560146aa80c066c1b9467f1de53e10",
-            "description": "The commit that added clue 2024071201 to the site"
-          },
-          "date": "2024-07-12"
-        },
-        {
-          "kind": "official",
-          "text": "There will be red herrings.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/cc31e9fb06560146aa80c066c1b9467f1de53e10",
-            "description": "The commit that added clue 2024071201 to the site"
-          },
-          "date": "2024-07-12"
-        },
-        {
-          "kind": "official",
-          "text": "Speed is critical. Be the first to discover the seed phrase and then control the \ud83c\udfc6 at the end of the \ud83c\udf08.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/cc31e9fb06560146aa80c066c1b9467f1de53e10",
-            "description": "The commit that added clue 2024071201 to the site"
-          },
-          "date": "2024-07-12"
-        },
-        {
-          "kind": "official",
-          "text": "These words will be useful:",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/8f6324332fd7a5251de39ef23cb915a86d0c300d",
-            "description": "The commit that added clue 2024071202 to the site"
-          },
-          "date": "2024-07-12"
-        },
-        {
-          "kind": "official",
-          "text": "Beneath the surface, truths do sleep, In the dark, their secrets keep. Lift the veil, and you will see, To reveal, expose, and set them free. What word embodies this quest?",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/8e39e894d07fd7eec11215ea0c185ca2a5304dae",
-            "description": "The commit that added clue 2024071401 to the site"
-          },
-          "date": "2024-07-14"
-        },
-        {
-          "kind": "official",
-          "text": "The link to this clue will only open one time ever.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/061b99f1ae8f9d9e3e5a06a111dd62c6c3dfd1fe",
-            "description": "The commit that added clue 2024071402 to the site"
-          },
-          "date": "2024-07-14"
-        },
-        {
-          "kind": "official",
-          "text": "Picture whatafeeling.png. Alt: You gotta see it to believe it. Title: Don't be shocked, it's a fake.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/22f5c1d32de572197c088512f80fec156d13bbc6",
-            "description": "The commit that added clue 2024071601 to the site"
-          },
-          "date": "2024-07-16"
-        },
-        {
-          "kind": "official",
-          "text": "The month in which the world celebrates the harvest and prepares for the coming winter also saw the release of a transformative paper announcing a peer-to-peer electronic cash system.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/472b950d06da06d71dfef5339542d6ee5beb88fa",
-            "description": "The commit that added clue 2024071901 to the site"
-          },
-          "date": "2024-07-19"
-        },
-        {
-          "kind": "official",
-          "text": "web favorite icon",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/601bcdece6d7d100b989df252172483516760361",
-            "description": "The commit that added clue 2024072001 to the site"
-          },
-          "date": "2024-07-20"
-        },
-        {
-          "kind": "official",
-          "text": "\ud83e\udd22",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/4a7f6003d9f4ee15775fcd93dcb6100c9d5830d3",
-            "description": "The commit that added clue 2024072401 to the site"
-          },
-          "date": "2024-07-24"
-        },
-        {
-          "kind": "official",
-          "text": "Summation of x_i from i=1 to n equals 29,045, given that each x_i is between 1 and 2,048.",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/15d33dff96bc4837d98ce77d36826cf2392facf1",
-            "description": "The commit that added clue 2024072801 to the site"
-          },
-          "date": "2024-07-28"
-        },
-        {
-          "kind": "official",
-          "text": "m/84'/0'/0'/0/0",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/b77ed999cf3596e9f621d41ee0da84294d2d9d5f",
-            "description": "The commit that added clue 2024073001 to the site"
-          },
-          "date": "2024-07-30"
-        },
-        {
-          "kind": "official",
-          "text": "Picture illusionsmichael.png. Alt: Magician pulling back a large black cloth, mid-motion, revealing something hidden, while an astonished audience looks on in wonder. Title: Illusions Michael",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/77ce96e587a35b3a1deed9e45f97805a5a859380",
-            "description": "The commit that added clue 2024080901 to the site"
-          },
-          "date": "2024-08-09"
-        },
-        {
-          "kind": "official",
-          "text": "Encrypted Text: af12ff6a02e571eae376e579a00bfdd318afee92 IV: 4faf05ee74196a6062d383e6 Password: answer to 2024-07-19 clue (lc) Salt: salt",
-          "source": "https://seed-phrase.com/",
-          "confirmation": {
-            "url": "https://github.com/metaneer/seed-phrase/commit/372f4df65f850606c9ccaa59b93840ce60f24c04",
-            "description": "The commit that added clue 2024081401 to the site"
-          },
-          "date": "2024-08-14"
-        }
-      ],
-      "assets": {
-        "hints": [
-          "bip-0039-wordlist-en-CN.pdf",
-          "whatafeeling.png",
-          "SPfavicon-256x256.png",
-          "sumofwords.png",
-          "illusionsmichael.png"
-        ],
-        "source_url": "https://seed-phrase.com/",
-        "digests": [
-          {
-            "file": "bip-0039-wordlist-en-CN.pdf",
-            "sha256": "18336786ef2909490b5c4f6ccda7a9ba38a0c176a61aa2eaa4a526110e707700",
-            "bytes": 27529,
-            "url": "https://seed-phrase.com/bip-0039-wordlist-en-CN.pdf",
-            "archive": "https://web.archive.org/web/20260209175939id_/https://seed-phrase.com/bip-0039-wordlist-en-CN.pdf"
-          },
-          {
-            "file": "whatafeeling.png",
-            "sha256": "b4f9ad85abbd6105aef8d79110b2be242c08294c13a1ad66d3a73883c96b7d78",
-            "bytes": 2244247,
-            "url": "https://seed-phrase.com/img/whatafeeling.png",
-            "archive": "https://web.archive.org/web/20241220094525id_/https://seed-phrase.com/img/whatafeeling.png"
-          },
-          {
-            "file": "SPfavicon-256x256.png",
-            "sha256": "1cdf7207e6d70d8e15036733ec4644b1448768c98bb74d68d6ee27aa6623755d",
-            "bytes": 52892,
-            "url": "https://seed-phrase.com/img/SPfavicon-256x256.png",
-            "archive": "https://web.archive.org/web/20241220094525id_/https://seed-phrase.com/img/SPfavicon-256x256.png"
-          },
-          {
-            "file": "sumofwords.png",
-            "sha256": "1cba74a2d97ab7641e64029aa0b171699838e41e0eac835ffd2cf82696c82cb1",
-            "bytes": 35150,
-            "url": "https://seed-phrase.com/img/sumofwords.png",
-            "archive": "https://web.archive.org/web/20241220094525id_/https://seed-phrase.com/img/sumofwords.png"
-          },
-          {
-            "file": "illusionsmichael.png",
-            "sha256": "641be431035c90b55ac98165518c70b2b6d75864ae38a401df4d0fbdd1186aa2",
-            "bytes": 1214522,
-            "url": "https://seed-phrase.com/img/illusionsmichael.png",
-            "archive": "https://web.archive.org/web/20241220094525id_/https://seed-phrase.com/img/illusionsmichael.png"
-          }
-        ]
-      },
-      "stages": [],
-      "hint_count": 14,
-      "tx_count": 2,
       "checked": {
         "state": "funded-unspent",
         "balance": 1000000,
@@ -4514,56 +5041,6 @@
         "balance": 1000000000000000000,
         "unit": "wei",
         "source": "rpc",
-        "on": "2026-11-10"
-      }
-    },
-    {
-      "id": "zden/level-halv",
-      "collection": "zden",
-      "author": "Zden",
-      "chain": "bitcoin",
-      "address": "1crypto24HCr178iMcKd5iUi5D4rsg1nK",
-      "address_kind": "p2pkh",
-      "status": "unsolved",
-      "prize": 0.003125,
-      "prize_asset": "BTC",
-      "start_date": "2024-04-18",
-      "source_url": "https://crypto.haluska.sk/cryptoHALV.png",
-      "techniques": null,
-      "pubkey": null,
-      "pre_genesis": false,
-      "hints": [
-        {
-          "kind": "official",
-          "text": "Level HALV - my new crypto puzzle to celebrate the fourth Bitcoin Halving. This level is way easier than LVL 5. It shouldn't take long until it's solved.",
-          "source": "https://crypto.haluska.sk/",
-          "confirmation": {
-            "url": "https://web.archive.org/web/20240519071031/https://crypto.haluska.sk/",
-            "description": "Wayback capture of the puzzle page"
-          }
-        }
-      ],
-      "assets": {
-        "puzzle": "level-halv/puzzle.png",
-        "source_url": "https://crypto.haluska.sk/cryptoHALV.png",
-        "digests": [
-          {
-            "file": "level-halv/puzzle.png",
-            "sha256": "3a487ebaeb4801137f09159a2d533046936cd395f4e2f7d115ac554607790e95",
-            "bytes": 61566,
-            "url": "https://crypto.haluska.sk/cryptoHALV.png",
-            "archive": "https://web.archive.org/web/20250907231738id_/https://crypto.haluska.sk/cryptoHALV.png"
-          }
-        ]
-      },
-      "stages": [],
-      "hint_count": 1,
-      "tx_count": 1,
-      "checked": {
-        "state": "funded-unspent",
-        "balance": 312500,
-        "unit": "sats",
-        "source": "explorer",
         "on": "2026-11-10"
       }
     }

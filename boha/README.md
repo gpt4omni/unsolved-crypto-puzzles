@@ -11,11 +11,15 @@ balance can change between syncs; verify the address before spending time on it.
 
 ## Snapshot
 
-- boha version: `0.31.0` (data `a747e6ab583e`)
-- all records: 558 across 51 collections
-- unsolved records: 113
-- new in this sync: 0
-- no longer unsolved: 0
+- boha version: `0.32.3` (data `7f347a3e34c3`)
+- all records: 584 across 54 collections
+- unsolved records: 109
+- new in this sync: 1
+- no longer unsolved: 5
+
+New records: `oobit`
+
+Removed records: `mineshop`, `path-to-greatness`, `rushwallet/30`, `seed-phrase`, `zden/level-halv`
 
 ## Unsolved records
 
@@ -59,7 +63,7 @@ balance can change between syncs; verify the address before spending time on it.
 | `bits/137` | bits | bitcoin | 13.7 BTC | `15nf31J46iLuK1ZkTnqHo7WgN5cARFK3RA` | funded-unspent (1,370,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/138` | bits | bitcoin | 13.8 BTC | `1Ab4vzG6wEQBDNQM1B2bvUz4fqXXdFk2WT` | funded-unspent (1,380,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/139` | bits | bitcoin | 13.9 BTC | `1Fz63c775VV9fNyj25d9Xfw3YHE6sKCxbt` | funded-unspent (1,390,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
-| `bits/140` | bits | bitcoin | 14.0000224 BTC | `1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo` | funded-unspent (1,400,002,240 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
+| `bits/140` | bits | bitcoin | 14.0000288 BTC | `1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo` | funded-unspent (1,400,002,240 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/141` | bits | bitcoin | 14.10014846 BTC | `1CD91Vm97mLQvXhrnoMChhJx4TP9MaQkJo` | funded-unspent (1,410,014,846 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/142` | bits | bitcoin | 14.2 BTC | `15MnK2jXPqTMURX4xC3h4mAZxyCcaWWEDD` | funded-unspent (1,420,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/143` | bits | bitcoin | 14.3 BTC | `13N66gCzWWHEZBxhVxG18P8wyjEWF9Yoi1` | funded-unspent (1,430,000,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
@@ -80,7 +84,7 @@ balance can change between syncs; verify the address before spending time on it.
 | `bits/158` | bits | bitcoin | 15.80001 BTC | `19z6waranEf8CcP8FqNgdwUe1QRxvUNKBG` | funded-unspent (1,580,001,000 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/159` | bits | bitcoin | 15.900026 BTC | `14u4nA5sugaswb6SZgn5av2vuChdMnD9E5` | funded-unspent (1,590,002,600 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/160` | bits | bitcoin | 16.00123082 BTC | `1NBC8uXJy1GiJ6drkiZa1WuKn51ps7EPTv` | funded-unspent (1,600,123,082 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
-| `bits/71` | bits | bitcoin | 7.10195986 BTC | `1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU` | funded-unspent (710,195,986 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
+| `bits/71` | bits | bitcoin | 7.10196696 BTC | `1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU` | funded-unspent (710,195,986 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/72` | bits | bitcoin | 7.20014379 BTC | `1JTK7s9YVYywfm5XUH7RNhHJH1LshCaRFR` | funded-unspent (720,014,379 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/73` | bits | bitcoin | 7.30013849 BTC | `12VVRNPi4SJqUTsp6FmqDqY5sGosDtysn4` | funded-unspent (730,013,849 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
 | `bits/74` | bits | bitcoin | 7.40004977 BTC | `1FWGcVDK3JGzCC3WtkYetULPszMaK2Jksv` | funded-unspent (740,004,977 sats) | [post](https://bitcointalk.org/index.php?topic=5218972) |
@@ -107,22 +111,19 @@ balance can change between syncs; verify the address before spending time on it.
 | `brave-new-world` | brave-new-world | bitcoin | 0.20107284 BTC | `1KfZGvwZxsvSmemoCmEV75uqcNzYBHjkHZ` | funded-unspent (20,107,284 sats) | [post](https://www.reddit.com/user/stsh_n/comments/j79zvj/bitcoin_puzzle_2000/) |
 | `crypto-puzzles/2` | crypto-puzzles | ethereum | 0.05 ETH | `0x1fa8Be9De5bBFE047C72dB8E8E3257128F7661ad` | funded-unspent (0.050000 ETH) | [post](https://www.youtube.com/watch?v=TRUUTryah70) |
 | `great-riddle` | great-riddle | bitcoin | 0.00423871 BTC | `bc1qm3ayuhn7wppuqxaywu8ea0lggs8myy7543fekk` | funded-unspent (423,871 sats) | [post](https://www.thegreatprint.net/riddle) |
-| `gsmg` | gsmg | bitcoin | 1.25649674 BTC | `1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe` | funded-unspent (125,649,674 sats) | [post](https://gsmg.io/puzzle) |
+| `gsmg` | gsmg | bitcoin | 1.2565988 BTC | `1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe` | funded-unspent (125,649,674 sats) | [post](https://gsmg.io/puzzle) |
 | `hash-collision/hash160` | hash-collision | bitcoin | 0.10026873 BTC | `39VXyuoc6SXYKp9TcAhoiN1mb4ns6z3Yu6` | funded-unspent (10,026,873 sats) | [post](https://bitcointalk.org/index.php?topic=293382.0) |
 | `hash-collision/hash256` | hash-collision | bitcoin | 0.10026873 BTC | `3DUQQvz4t57Jy7jxE86kyFcNpKtURNf1VW` | funded-unspent (10,026,873 sats) | [post](https://bitcointalk.org/index.php?topic=293382.0) |
 | `hash-collision/ripemd160` | hash-collision | bitcoin | 0.11576888 BTC | `3KyiQEGqqdb4nqfhUzGKN6KPhXmQsLNpay` | funded-unspent (11,576,888 sats) | [post](https://bitcointalk.org/index.php?topic=293382.0) |
 | `hash-collision/sha256` | hash-collision | bitcoin | 0.27734251 BTC | `35Snmmy3uhaer2gTboc81ayCip4m9DT4ko` | funded-unspent (27,734,251 sats) | [post](https://bitcointalk.org/index.php?topic=293382.0) |
 | `luckylurker/vault-2` | luckylurker | bitcoin | 1 BTC | `bc1qnepv9pcnqvndux9h9mcaxvk6u993rc0lew9fpp` | funded-unspent (100,000,000 sats) | [post](https://luckylurker.com/bitcoin-vault-2/) |
-| `mineshop` | mineshop | ethereum | 8.61254155 ETH | `0x9C2F44EFAd0c1E852a09dF9939e6DaF061140CaF` | funded-unspent (8.612542 ETH) | [post](https://www.youtube.com/watch?v=w4mpiuBP_aY) |
 | `move-over-brokers/en-medium-1` | move-over-brokers | bitcoin | 0.002 BTC | `17Y9czcbcCz433QXsy1SGQjwLb27BBtLLZ` | funded-unspent (200,000 sats) | [post](https://kf106.medium.com/everyone-loves-a-treasure-hunt-93885ae8d80a) |
 | `move-over-brokers/en-very-hard-2` | move-over-brokers | bitcoin | 0.002 BTC | `1DZ5NbUwDgxeJkKhQLgYcUUX36PtYso1pm` | funded-unspent (200,000 sats) | [post](https://kf106.medium.com/everyone-loves-a-treasure-hunt-93885ae8d80a) |
 | `move-over-brokers/it-very-hard` | move-over-brokers | bitcoin | 0.002 BTC | `19kkawFcg2U2s6vq368MXD7FJU9JZvRrjA` | funded-unspent (200,000 sats) | [post](https://kf106.medium.com/everyone-loves-a-treasure-hunt-93885ae8d80a) |
-| `path-to-greatness` | path-to-greatness | litecoin | 3.02608794 LTC | `LUtL7qnm3gzxKjHcfVLSjydqhhinTVmTmS` | funded-unspent (3.026088 LTC) | [post](https://p2gtreasure.com/) |
+| `oobit` | oobit | bitcoin | 0.01545 BTC | `1KKtnqLdK17ndRRwF8zaKZH6FSkSmTN6fk` | funded-unspent (1,545,000 sats) | [post](https://bitcoinpuzzles.io/pt/puzzles/139) |
 | `phy` | phy | bitcoin | 0.008 BTC | `bc1qrpn28qa82uyjg37dvsz3w7wpm3kpdea957nm9p` | funded-unspent (800,000 sats) | [post](https://bitcointalk.org/index.php?topic=5584952.msg66802369#msg66802369) |
 | `real-big-block` | real-big-block | bitcoin | 0.777 BTC | `14zMkTgaVXJcxdh4JdWi29MLRR44iUSG9W` | funded-unspent (77,700,000 sats) | [post](https://www.reddit.com/r/Grycoin/comments/cgkpbb/777_mbtc_quizchain_last_block/) |
-| `rushwallet/30` | rushwallet | bitcoin |  BTC | `13Q8hJqagtd77ojTJcEZPjTz2sBFSsYxyj` | funded-unspent (1,000,000 sats) | [post](https://web.archive.org/web/20150208172337/https://rushwallet.com/contest) |
 | `school-of-bitcoin` | school-of-bitcoin | bitcoin | 0.01 BTC | `bc1qcsdfkaqgy9ux668vmzflzqsyg0qtspncymt5ed` | funded-unspent (1,000,000 sats) | [post](https://x.com/schoolofbitcoin/status/1860193190491619457) |
-| `seed-phrase` | seed-phrase | bitcoin | 0.01 BTC | `bc1q7x3p3rkmkxgf20n3apkccqcmn5mdtsf8zx5227` | funded-unspent (1,000,000 sats) | [post](https://seed-phrase.com/) |
 | `teikhos/0` | teikhos | ethereum | 1.00001203 ETH | `0xaec7e8c221c3fd24e75c996e32289235fd899ebf` | funded-unspent (1.000012 ETH) | [post](https://etherscan.io/address/0xaec7e8c221c3fd24e75c996e32289235fd899ebf#code) |
 | `teikhos/1` | teikhos | ethereum | 1.00000203 ETH | `0x17e5e0910b9185b0ede564dcbf074ca910ad56a4` | funded-unspent (1.000002 ETH) | [post](https://etherscan.io/address/0x17e5e0910b9185b0ede564dcbf074ca910ad56a4#code) |
 | `teikhos/2` | teikhos | ethereum | 0.50000203 ETH | `0xd7c6d542f3dcdceda845112b8fd567b8f8655805` | funded-unspent (0.500002 ETH) | [post](https://etherscan.io/address/0xd7c6d542f3dcdceda845112b8fd567b8f8655805#code) |
@@ -133,7 +134,6 @@ balance can change between syncs; verify the address before spending time on it.
 | `weave/10` | weave | arweave | 500.02225493 AR | `bkjJGw3NLxs8OAyRxgTL-QFpiB3lBJqZ76kDhWdB-Rs` | funded-unspent (500.022255 AR) | [post](https://arweave.net/1fLPMP_smP6ipdIYbYUAZtFPwO4crdYr4kMVf5uTivg) |
 | `weave/11` | weave | ethereum | 1 ETH | `0xff2142e98e09b5344994f9beb9c56c95506b9f17` | funded-unspent (1.000000 ETH) | [post](https://arweave.net/CzITHnEIlkQw9SbaX5futCzFrKk1qe_NwvWnIBmP2fY) |
 | `weave/3` | weave | arweave | 1,000.16583801 AR | `wHP6OPG5GMF5dedo_CD8AAy6x8La-gfI5b5pk65Tx_0` | funded-unspent (1000.165838 AR) | [post](https://ur42unm2jhdm.arweave.net/VLJIGuTJewofKx8ad4JYQs93nEuGnkgjrIt_Sd2QPYw) |
-| `zden/level-halv` | zden | bitcoin | 0.003125 BTC | `1crypto24HCr178iMcKd5iUi5D4rsg1nK` | funded-unspent (312,500 sats) | [post](https://crypto.haluska.sk/cryptoHALV.png) |
 
 ## By collection
 
@@ -151,19 +151,15 @@ balance can change between syncs; verify the address before spending time on it.
 | gsmg | 1 | 1 |
 | hash-collision | 4 | 4 |
 | luckylurker | 1 | 1 |
-| mineshop | 1 | 1 |
 | move-over-brokers | 3 | 3 |
-| path-to-greatness | 1 | 1 |
+| oobit | 1 | 1 |
 | phy | 1 | 1 |
 | real-big-block | 1 | 1 |
-| rushwallet | 1 | 1 |
 | school-of-bitcoin | 1 | 1 |
-| seed-phrase | 1 | 1 |
 | teikhos | 4 | 4 |
 | walking-banks | 2 | 2 |
 | wealth-in-poetry | 1 | 1 |
 | weave | 3 | 3 |
-| zden | 1 | 1 |
 
 ## How this stays current
 

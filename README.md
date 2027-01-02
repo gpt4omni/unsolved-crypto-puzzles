@@ -155,9 +155,9 @@ grouped by prize, is in the tables below.
 <!-- boha:start -->
 ![Bar chart of boha unsolved prizes](assets/boha-prize-map.svg)
 
-*The 113 unsolved records in the boha watchlist, valued at the 2026-10-24 snapshot. These are separate from the curated folders and are not included in the totals above.*
+*The 109 unsolved records in the boha watchlist, valued at the 2026-10-24 snapshot. These are separate from the curated folders and are not included in the totals above.*
 
-**boha 0.31.0** (data `a747e6ab583e`) | **558 records** | **113 unsolved** | **113 live-checked as funded**
+**boha 0.32.3** (data `7f347a3e34c3`) | **584 records** | **109 unsolved** | **109 live-checked as funded**
 
 | ID | Prize | Chain | Live check | Source |
 |---|---|---|---|---|
